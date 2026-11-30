@@ -1,17 +1,8 @@
 import fs from 'node:fs';
-
 const here=new URL('./',import.meta.url);
-const read=file=>fs.readFileSync(new URL(file,here),'utf8');
-
+const read=p=>fs.readFileSync(new URL(p,here),'utf8');
 export function renderStudy(){
-  let page=read('page.html');
-  const sections=JSON.parse(read('sections.json'));
-  for(const {folder} of sections){
-    let html=read('sections/'+folder+'/index.html');
-    if(folder==='08-design-evolution'){
-      html=html.replace('{{exploration}}',read('sections/'+folder+'/exploration.html'));
-    }
-    page=page.replace('{{'+folder+'}}',html);
-  }
-  return page;
+ const chapters=JSON.parse(read('sections.json'));
+ const footer=read('../../footer/index.html').replaceAll('src="sections/footer/','src="../../../sections/footer/');
+ return read('page.html').replace('{{navigation}}',read('navigation.html')).replace('{{chapter-styles}}',chapters.map(c=>'<link rel="stylesheet" href="chapters/'+c.folder+'/styles.css">').join('\n')).replace('{{chapters}}',chapters.map(c=>read('chapters/'+c.folder+'/index.html')).join('\n')).replace('{{footer}}',footer);
 }

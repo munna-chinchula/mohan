@@ -2,9 +2,9 @@
 
 Repository: https://github.com/munna-chinchula/mohan
 
-Selected Works is organized by project under sections/selected-works/. ManzilChaser contains the homepage card and its complete case study. Each of its ten chapters has its own folder under sections/selected-works/manzilchaser/sections/. Read its EDITING.md and sections.json before changing it.
+Selected Works is organized by project under sections/selected-works/. ManzilChaser contains the homepage card and its complete case study. Each of its 17 chapters has its own folder under sections/selected-works/manzilchaser/chapters/. Read its EDITING.md and sections.json before changing it.
 
-The ten case-study chapters match the cropped Figma frames supplied by the user. Homepage folders remain under sections/hero, journey, life-beyond-screen and footer. Other work cards have folders for vasthra-shree, academic-app and parkease.
+The 17 case-study chapters follow the revised Figma structure and supplied screenshots. Homepage folders remain under sections/hero, journey, life-beyond-screen and footer. Other work cards have folders for vasthra-shree, academic-app and parkease.
 
 The user authorized pushing the named, organized sections in this turn. For later changes, push only when asked.
 

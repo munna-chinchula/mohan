@@ -1,32 +1,25 @@
 # ManzilChaser case study
 
-The page is split into ten editable sections matching the supplied cropped Figma frames.
+The revised case study follows Figma frame 371:9309 and the supplied section screenshots. Each of the 17 chapters has its own HTML, styles, artwork, and Figma reference.
 
-| Folder | Figma node | Desktop frame |
+| Folder | Section | Figma node |
 | --- | --- | --- |
-| sections/01-hero | 213:5452 | 1440 × 900 |
-| sections/02-the-beginning | 233:9509 | 1440 × 900 |
-| sections/03-the-problem | 233:10753 | 1440 × 900 |
-| sections/04-discovery | 233:11985 | 1440 × 1260 |
-| sections/05-the-focus | 233:13217 | 1440 × 900 |
-| sections/06-the-parents-perspective | 233:14449 | 1440 × 900 |
-| sections/07-the-product-decision | 233:15681 | 1440 × 1800 |
-| sections/08-design-evolution | 233:16913 | 1440 × 2180 |
-| sections/09-the-outcome | 233:18145 | 1440 × 900 |
-| sections/10-reflection | 233:19377 | 1440 × 724 |
+| chapters/01-hero | Project overview | 372:11466 |
+| chapters/02-the-problem | The problem | 372:11414 |
+| chapters/03-what-i-found | What I found | 372:11425 |
+| chapters/04-how-i-decided | How I decided | 372:11440 |
+| chapters/05-discovery | Discovery | 233:12025 |
+| chapters/06-the-nine-decisions | The nine decisions | 372:11454 |
+| chapters/07-the-parents-perspective | The Parent’s Perspective | 233:14530 |
+| chapters/08-part-1-whole-journey | Part 1 — Look at the whole journey | 365:13456 |
+| chapters/09-part-2-class-type | Part 2 — The teacher suggests the class type | 370:8968 |
+| chapters/10-part-2-path-guide | Suggest a path for the child | 362:13381 |
+| chapters/11-part-2-doubt-solver | Doubt solver | 365:13641 |
+| chapters/12-part-3-class-types | Part 3 — Many class types | 365:13707 |
+| chapters/13-part-3-light-pass | Add Light Pass | 365:13791 |
+| chapters/14-part-3-compare-courses | Compare courses | 365:13860 |
+| chapters/15-part-4-simple-steps | Part 4 — Simple steps | 371:9203 |
+| chapters/16-part-4-menu | Menu: where the team decided differently | 365:13981 |
+| chapters/17-results | Results | 372:11898 |
 
-## Edit a section
-
-Each section contains index.html, styles.css, assets/ and editing notes. Its image references start with sections/<folder>/ because the build combines the fragments into the case-study page.
-
-The evolution section also contains exploration.html and exploration.css for its seven miniature website designs. The hero preserves the logo and custom headline lettering as exported Figma artwork.
-
-page.html controls the page shell and stylesheet order. sections.json controls section order and records Figma IDs. styles.css contains shared typography and grid foundations. render.mjs combines these files for the local server and build.
-
-Run npm run dev (or node server.mjs) from the portfolio root. Refresh after editing; section changes are read directly by the local server. Run npm run build (or node build.mjs) to regenerate index.html and dist/ before publication. Do not edit the generated case-study index.html.
-
-Desktop sections retain the proportions and cropping of the Figma frames. On mobile, they flow vertically so the narrative stays readable.
-
-responsive.css loads last and contains shared mobile adjustments, so later section styles cannot override mobile widths. Keep section-specific visual edits in each section folder.
-
-The current work is local. Push only when the user asks. HANDOFF.md in the portfolio root records the continuation context.
+Read EDITING.md before changing the page. Discovery and Parent’s Perspective retain their original reference sections. Role and Team use the user’s revised copy. The existing shared contact footer follows Results.

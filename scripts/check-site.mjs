@@ -21,4 +21,14 @@ for(const mode of ['laptop','tablet','mobile'])for(const project of projects){
  if(!html.includes(project==='manzilchaser'?'href=':'data-missing='))throw Error('Missing card action: '+base);
  if(/style=\{\{/.test(html))throw Error('Unconverted style: '+base);
 }
-console.log(`Verified ${count} local references and all 12 responsive cards.`);
+const studyBase='sections/selected-works/manzilchaser/';
+const chapters=JSON.parse(fs.readFileSync(studyBase+'sections.json','utf8'));
+const study=fs.readFileSync(studyBase+'index.html','utf8');
+if(chapters.length!==17)throw Error('Expected all 17 revised case-study chapters');
+for(const chapter of chapters){
+ for(const file of ['index.html','styles.css','README.md'])if(!fs.existsSync(studyBase+'chapters/'+chapter.folder+'/'+file))throw Error('Missing editable chapter file: '+chapter.folder+'/'+file);
+ if(!study.includes('data-figma-node="'+chapter.figmaNode+'"'))throw Error('Chapter absent from built study: '+chapter.title);
+}
+if((study.match(/<ol\b/g)||[]).length!==9)throw Error('Expected nine product decisions');
+for(const copy of ['Only designer. I built it from zero.','No results yet. Here is what I would check next.','Will my child get the learning support they need?','id="contact"'])if(!study.includes(copy))throw Error('Missing revised content: '+copy);
+console.log(`Verified ${count} local references, all 12 responsive cards, 17 case-study chapters, nine decisions and the shared footer.`);
