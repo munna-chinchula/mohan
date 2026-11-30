@@ -20,68 +20,65 @@
     "title": "How I decided"
   },
   {
-    "folder": "05-discovery",
-    "figmaNode": "233:12025",
-    "title": "Discovery"
-  },
-  {
-    "folder": "06-the-nine-decisions",
+    "folder": "05-the-nine-decisions",
     "figmaNode": "372:11454",
     "title": "The nine decisions"
   },
   {
-    "folder": "07-the-parents-perspective",
-    "figmaNode": "233:14530",
-    "title": "The Parent’s Perspective"
-  },
-  {
-    "folder": "08-part-1-whole-journey",
+    "folder": "06-part-1-whole-journey",
     "figmaNode": "365:13456",
     "title": "Part 1 — Look at the whole journey"
   },
   {
-    "folder": "09-part-2-class-type",
+    "folder": "07-part-2-class-type",
     "figmaNode": "370:8968",
     "title": "Part 2 — The teacher suggests the class type"
   },
   {
-    "folder": "10-part-2-path-guide",
+    "folder": "08-part-2-path-guide",
     "figmaNode": "362:13381",
     "title": "Suggest a path for the child"
   },
   {
-    "folder": "11-part-2-doubt-solver",
+    "folder": "09-part-2-doubt-solver",
     "figmaNode": "365:13641",
     "title": "Doubt solver"
   },
   {
-    "folder": "12-part-3-class-types",
+    "folder": "10-part-3-class-types",
     "figmaNode": "365:13707",
     "title": "Part 3 — Many class types"
   },
   {
-    "folder": "13-part-3-light-pass",
+    "folder": "11-part-3-light-pass",
     "figmaNode": "365:13791",
     "title": "Add Light Pass"
   },
   {
-    "folder": "14-part-3-compare-courses",
+    "folder": "12-part-3-compare-courses",
     "figmaNode": "365:13860",
     "title": "Compare courses"
   },
   {
-    "folder": "15-part-4-simple-steps",
+    "folder": "13-part-4-simple-steps",
     "figmaNode": "371:9203",
     "title": "Part 4 — Simple steps"
   },
   {
-    "folder": "16-part-4-menu",
+    "folder": "14-part-4-menu",
     "figmaNode": "365:13981",
     "title": "Menu: where the team decided differently"
   },
   {
-    "folder": "17-results",
+    "folder": "15-results",
     "figmaNode": "372:11898",
     "title": "Results"
+  },
+  {
+    "folder": "16-next-works",
+    "figmaNode": "379:14007",
+    "mobileFigmaNode": "379:16412",
+    "title": "Next works",
+    "kind": "related-work"
   }
 ]

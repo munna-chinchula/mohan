@@ -24,11 +24,18 @@ for(const mode of ['laptop','tablet','mobile'])for(const project of projects){
 const studyBase='sections/selected-works/manzilchaser/';
 const chapters=JSON.parse(fs.readFileSync(studyBase+'sections.json','utf8'));
 const study=fs.readFileSync(studyBase+'index.html','utf8');
-if(chapters.length!==17)throw Error('Expected all 17 revised case-study chapters');
+if(chapters.length!==16)throw Error('Expected all 16 named case-study sections');
 for(const chapter of chapters){
- for(const file of ['index.html','styles.css','README.md'])if(!fs.existsSync(studyBase+'chapters/'+chapter.folder+'/'+file))throw Error('Missing editable chapter file: '+chapter.folder+'/'+file);
- if(!study.includes('data-figma-node="'+chapter.figmaNode+'"'))throw Error('Chapter absent from built study: '+chapter.title);
+ for(const file of ['index.html','styles.css','README.md'])if(!fs.existsSync(studyBase+'sections/'+chapter.folder+'/'+file))throw Error('Missing editable section file: '+chapter.folder+'/'+file);
+ if(!study.includes((chapter.kind==='related-work'?'data-node-id':'data-figma-node')+'="'+chapter.figmaNode+'"'))throw Error('Section absent from built study: '+chapter.title);
 }
-if((study.match(/<ol\b/g)||[]).length!==9)throw Error('Expected nine product decisions');
-for(const copy of ['Only designer. I built it from zero.','No results yet. Here is what I would check next.','Will my child get the learning support they need?','id="contact"'])if(!study.includes(copy))throw Error('Missing revised content: '+copy);
-console.log(`Verified ${count} local references, all 12 responsive cards, 17 case-study chapters, nine decisions and the shared footer.`);
+if(study.includes('id="discovery"')||study.includes('id="the-parents-perspective"'))throw Error('Removed research chapters remain in the assembled page');
+const desktopStudy=study.match(/<main class="revised-study">([\s\S]*?)<\/main>/)?.[1]||'';
+const mobileStudy=study.match(/<main class="mobile-study"[^>]*>([\s\S]*?)<\/main>/)?.[1]||'';
+for(const [mode,content] of Object.entries({desktop:desktopStudy,mobile:mobileStudy}))if((content.match(/<ol\b/g)||[]).length!==9)throw Error('Expected nine '+mode+' product decisions');
+for(const chapter of chapters.filter(c=>c.kind!=='related-work'))if(!fs.existsSync(studyBase+'sections/'+chapter.folder+'/mobile.html'))throw Error('Missing mobile chapter: '+chapter.title);
+if(!mobileStudy.includes('data-node-id="376:13398"'))throw Error('Missing Figma mobile layout');
+if((study.match(/class="next-work-card /g)||[]).length!==4)throw Error('Expected four next-work cards');
+if(study.indexOf('id="next-works"')>study.indexOf('id="contact"'))throw Error('Next works must precede the footer');
+for(const copy of ['Only designer. I built it from zero.','No results yet. Here is what I would check next.','id="contact"'])if(!study.includes(copy))throw Error('Missing revised content: '+copy);
+console.log(`Verified ${count} local references, all 12 responsive cards, 16 named case-study sections, nine decisions and the shared footer.`);

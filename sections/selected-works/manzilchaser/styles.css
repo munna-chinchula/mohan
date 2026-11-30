@@ -240,3 +240,7 @@
  .revised-study .rs525{position:relative;left:auto;top:auto;align-self:center;margin-top:20px}
  .study-question{font-size:20px;line-height:28px}
 }
+
+.research-stretch-inner{display:flex;flex:1 0 0;height:100%;align-items:center;justify-content:center;min-width:0;position:relative}
+.menu-chart-crop{position:absolute;inset:0;overflow:hidden;pointer-events:none}
+@media(max-width:700px){.research-stretch-inner{height:auto}.revised-study .rs246,.revised-study .rs368,.revised-study .rs483{height:auto}.revised-study .rs338{white-space:normal;overflow:visible;text-overflow:clip}}
