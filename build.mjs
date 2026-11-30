@@ -1,11 +1,15 @@
 import fs from 'node:fs';
+import path from 'node:path';
 import {renderPage} from './render-page.mjs';
-import {renderStudy} from './sections/selected-works/manzilchaser/render.mjs';
+import {renderStudy} from './case-studies/manzilchaser/render.mjs';
 const html=renderPage();
 const study=renderStudy();
-fs.writeFileSync('sections/selected-works/manzilchaser/index.html',study);
+fs.writeFileSync('case-studies/manzilchaser/index.html',study);
 fs.writeFileSync('index.html',html);
-fs.mkdirSync('dist',{recursive:true});
+const buildOutput=path.resolve('dist');
+if(path.dirname(buildOutput)!==process.cwd()||path.basename(buildOutput)!=='dist')throw Error('Unexpected build output directory');
+if(fs.existsSync(buildOutput))fs.rmSync(buildOutput,{recursive:true,force:true});
+fs.mkdirSync(buildOutput,{recursive:true});
 fs.writeFileSync('dist/index.html',html);
 fs.copyFileSync('script.js','dist/script.js');
 for(const folder of ['sections','styles','case-studies'])fs.cpSync(folder,'dist/'+folder,{recursive:true});

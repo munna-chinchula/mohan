@@ -1,0 +1,29 @@
+.mobile-study{display:none}.mobile-study *{--tx:0px;--ty:0px;transform:translate(var(--tx),var(--ty));box-sizing:border-box}.mobile-study img{display:block}.mobile-study p,.mobile-study ol{margin:0}.mobile-study ol{padding-left:0;list-style-position:outside}
+.mobile-study .mc0{background:#fd8e00;position:relative;width:100%;height:100%}
+.mobile-study .mc1{--tx:-50%;position:absolute;height:4025px;left:50%;top:147.5px;width:350px}
+.mobile-study .mc2{position:absolute;background-color:white;height:3907.647px;left:0;overflow:clip;border-radius:22.876px;top:90.59px;width:350px}
+.mobile-study .mc3{--tx:-50%;position:absolute;align-content:stretch;display:flex;flex-direction:column;gap:24.227px;align-items:center;left:calc(50% + 0.5px);top:55.99px;width:320px}
+.mobile-study .mc457{--tx:-50%;position:absolute;height:166.453px;left:calc(50% - 0.21px);top:-20.4px;width:221.58px}
+.mobile-study .mc458{position:absolute;inset:0;max-width:none;object-fit:cover;pointer-events:none;width:100%;height:100%}
+.mobile-study .mc459{--tx:-50%;position:absolute;align-content:stretch;display:flex;flex-direction:column;gap:3.519px;align-items:center;left:50%;top:62px;width:390px}
+.mobile-study .mc460{display:flex;height:27.367px;align-items:center;justify-content:center;position:relative;flex-shrink:0;width:119.021px}
+.mobile-study .mc461{flex:none;rotate:-4.37deg}
+.mobile-study .mc462{background-color:white;border-width:0.543px;border-color:#d2dae4;border-style:solid;align-content:stretch;filter:drop-shadow(0px 2.173px 1.087px rgba(0,0,0,0.12));display:flex;flex-direction:column;gap:5.433px;align-items:flex-start;justify-content:center;padding:2.173px;position:relative;border-radius:6.52px}
+.mobile-study .mc463{align-content:stretch;display:flex;gap:2.315px;align-items:center;padding-left:2.894px;padding-right:2.894px;position:relative;border-radius:3.26px;flex-shrink:0}
+.mobile-study .mc464{height:7.908px;position:relative;flex-shrink:0;width:14.423px}
+.mobile-study .mc465{position:absolute;display:block;inset:0;max-width:none;width:100%;height:100%}
+.mobile-study .mc466{align-content:stretch;display:flex;flex-direction:column;align-items:flex-start;position:relative;flex-shrink:0}
+.mobile-study .mc467{font-style:'Manrope:Bold';font-weight:700;line-height:0;position:relative;flex-shrink:0;font-size:0px;color:black;letter-spacing:-0.1158px;white-space:nowrap}
+.mobile-study .mc468{font-style:'SF Pro:Black';font-weight:1000;line-height:12.734px;color:#ff7a00;font-size:10.419px}
+.mobile-study .mc469{font-style:'SF Pro:Black';font-weight:1000;line-height:12.734px;color:#0051a0;font-size:10.419px}
+.mobile-study .mc470{position:absolute;align-content:stretch;display:flex;align-items:center;left:105.27px;padding-top:0.424px;top:2.47px}
+.mobile-study .mc471{align-content:stretch;display:flex;flex-direction:column;align-items:center;justify-content:center;padding-left:0.424px;padding-right:0.424px;padding-top:0.637px;padding-bottom:0.637px;position:relative;border-radius:1.486px;flex-shrink:0;width:2.971px;height:2.971px}
+.mobile-study .mc472{font-style:'SF Pro:Medium';font-weight:510;line-height:normal;position:relative;flex-shrink:0;color:#0051a0;font-size:1.415px;white-space:nowrap}
+.mobile-study .mc473{align-content:stretch;display:flex;flex-direction:column;align-items:center;position:relative;flex-shrink:0;width:100%}
+.mobile-study .mc474{display:flex;flex-direction:column;font-family:"Figtree";font-weight:600;justify-content:center;line-height:0;position:relative;flex-shrink:0;font-size:0px;color:white;text-align:center;letter-spacing:-0.132px;white-space:nowrap}
+.mobile-study .mc475{line-height:21.116px;margin-bottom:0;font-size:17.596px;white-space:pre}
+.mobile-study .mc476{font-family:"Schoolbell";font-weight:400;line-height:21.116px;font-style:normal;font-size:17.596px;white-space:pre}
+.mobile-study .mc0{width:390px;height:4274px}.mobile-study .mc2{height:4019px;background-image:linear-gradient(#e9e9e9 0.298px,transparent 0.298px),linear-gradient(90deg,#e9e9e9 0.298px,transparent 0.298px);background-size:29.807px 29.807px}
+.mobile-study [data-node-id="376:13859"],.mobile-study [data-node-id="376:13859"] span,.mobile-study [data-node-id="376:13862"]{font-family:Manrope,sans-serif}
+.mobile-study ol{list-style-position:inside}.mobile-study ol li{margin-inline-start:0}
+@media(max-width:700px){.revised-study{display:none}.mobile-study{display:block;width:390px;zoom:var(--mobile-study-scale,1);overflow:hidden;font-size:7.153px;line-height:9.538px}.mobile-study .mc0{height:4274px}}

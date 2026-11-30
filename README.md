@@ -10,7 +10,8 @@ Run `npm run build` or `node build.mjs` to regenerate the pages and `dist/` befo
 
 - `sections/hero/`: homepage hero and navigation.
 - `sections/selected-works/`: work section layout and project order.
-- `sections/selected-works/manzilchaser/`: ManzilChaser card and full case study.
+- `sections/selected-works/manzilchaser/`: homepage ManzilChaser cards.
+- `case-studies/manzilchaser/`: complete case study, with desktop/, tablet/ and mobile/ section folders.
 - `sections/selected-works/vasthra-shree/`: Vasthra Shree card.
 - `sections/selected-works/academic-app/`: Academic App card.
 - `sections/selected-works/parkease/`: ParkEase card.
@@ -18,11 +19,11 @@ Run `npm run build` or `node build.mjs` to regenerate the pages and `dist/` befo
 - `sections/life-beyond-screen/`: looping photo gallery.
 - `sections/footer/`: contact footer.
 
-Each project has separate `laptop/`, `tablet/`, and `mobile/` folders containing `card.html` and `card.css`, with shared artwork in `assets/`. See `sections/selected-works/DESIGN.md` for Figma references and verification steps. The ManzilChaser folder also has 16 numbered case-study section folders. Read its `EDITING.md` for the full editing workflow.
+Each project has separate `laptop/`, `tablet/`, and `mobile/` folders containing `card.html` and `card.css`, with shared artwork in `assets/`. See `sections/selected-works/DESIGN.md` for Figma references and verification steps. The complete case study lives in `case-studies/manzilchaser/`, organized into named desktop, tablet and mobile sections. Read its `EDITING.md` for the full editing workflow.
 
 `page.html` defines the homepage shell. `styles/shared.css` contains shared homepage styles. `render-page.mjs` combines homepage fragments; `build.mjs` generates the static output.
 
-The previous `/case-studies/manzilchaser/` URL redirects to the organized project page.
+The case study opens at `/case-studies/manzilchaser/`. The previous project-folder URL redirects there.
 
 Fonts load from Fontshare and Google Fonts; Lenis loads from jsDelivr. Native scrolling remains available if Lenis cannot load. The photo loop pauses on hover or keyboard focus and respects reduced motion.
 

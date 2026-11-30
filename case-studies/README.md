@@ -1,3 +1,3 @@
-# Previous links
+# Case studies
 
-This folder preserves the previous ManzilChaser URL. Editable project files now live in sections/selected-works/manzilchaser/.
+ManzilChaser is the complete case study in manzilchaser/. Its desktop/, tablet/ and mobile/ folders contain the named sections and editing notes. The portfolio landing page remains at ../index.html.
