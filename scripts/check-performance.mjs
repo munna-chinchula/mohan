@@ -9,6 +9,9 @@ for(const page of pages){
  if(!html.includes('responsive-layout.js')||(html.match(/data-responsive-layout=/g)||[]).length!==3)throw Error('Missing inert device layouts: '+page);
  if(gzipSync(html).length>110000)throw Error('Compressed HTML exceeded 110 KB budget: '+page);
  if(!html.includes('loading="lazy"'))throw Error('Missing deferred images: '+page);
+ for(const marker of ['property="og:image"','name="twitter:card"','rel="icon"','rel="apple-touch-icon"']){
+  if(!html.includes(marker))throw Error('Missing social preview or icon metadata: '+page);
+ }
  if(!fs.readFileSync(path.join('dist',page),'utf8').includes('responsive-layout.js'))throw Error('Built page differs: '+page);
  console.log(page+': '+Buffer.byteLength(html)+' bytes HTML, '+gzipSync(html).length+' bytes gzip, one local CSS request');
 }
@@ -28,4 +31,8 @@ function checkFiles(dir){for(const entry of fs.readdirSync(dir,{withFileTypes:tr
  else if(!fs.statSync(file).size)throw Error('Empty published file: '+file);
 }}
 checkFiles('dist');
+for(const file of ['portfolio-preview.png','portrait-icon.png']){
+ const asset='assets/shared/social/'+file;
+ if(!fs.readFileSync(asset).equals(fs.readFileSync(path.join('dist',asset))))throw Error('Social asset not published: '+file);
+}
 console.log('Verified nonempty production files and Vercel build settings.');

@@ -6,6 +6,32 @@ const manifestFile='assets/shared/optimized/manifest.json';
 const images=fs.existsSync(manifestFile)?JSON.parse(fs.readFileSync(manifestFile,'utf8')):{};
 const relative=(page,file)=>path.relative(path.dirname(page),file).replaceAll('\\','/');
 export function prepareDelivery(html,page){
+ const site='https://mohanchinchula.vercel.app';
+ const url=site+'/'+(page==='index.html'?'':page);
+ const title=html.match(/<title>([^<]+)<\/title>/)?.[1]||'Mohan Rao — Product Designer';
+ const description=html.match(/<meta name="description" content="([^"]+)"/)?.[1]||'Chinchula Mohan Rao — Product Designer';
+ const metadata=`
+ <link rel="canonical" href="${url}">
+ <link rel="icon" type="image/png" href="${relative(page,'assets/shared/social/portrait-icon.png')}">
+ <link rel="apple-touch-icon" href="${relative(page,'assets/shared/social/portrait-icon.png')}">
+ <meta property="og:type" content="website">
+ <meta property="og:site_name" content="Mohan Rao Portfolio">
+ <meta property="og:title" content="${title}">
+ <meta property="og:description" content="${description}">
+ <meta property="og:url" content="${url}">
+ <meta property="og:image" content="${site}/assets/shared/social/portfolio-preview.png">
+ <meta property="og:image:secure_url" content="${site}/assets/shared/social/portfolio-preview.png">
+ <meta property="og:image:type" content="image/png">
+ <meta property="og:image:width" content="1440">
+ <meta property="og:image:height" content="900">
+ <meta property="og:image:alt" content="Mohan Rao, Product Designer. Curious by nature. Always exploring, designing and building things that matter.">
+ <meta name="twitter:card" content="summary_large_image">
+ <meta name="twitter:title" content="${title}">
+ <meta name="twitter:description" content="${description}">
+ <meta name="twitter:image" content="${site}/assets/shared/social/portfolio-preview.png">
+ <meta name="twitter:image:alt" content="Mohan Rao — Product Designer portfolio preview">
+ `;
+ html=html.replace('</head>',metadata+'</head>');
  let critical=false;
  html=html.replace(/<section\b[^>]*>|<\/section>|<img\b[^>]*>|<video\b[^>]*>|<source\b[^>]*>/g,tag=>{
   if(tag.startsWith('<section'))critical=/\bid="(?:home|hero|mobile-hero|tablet-hero)"/.test(tag);
@@ -49,7 +75,7 @@ export function prepareDelivery(html,page){
 
 // Publish only resources referenced by the pages, not editing fragments or experiments.
 export function copyDeliveryFiles(pages,output){
- const queue=[...pages,'assets/shared/lenis/LICENSE'],seen=new Set();
+ const queue=[...pages,'assets/shared/lenis/LICENSE','assets/shared/social/portfolio-preview.png'],seen=new Set();
  while(queue.length){
   const file=queue.pop().replaceAll('\\','/');if(seen.has(file))continue;seen.add(file);
   const dest=path.join(output,file);fs.mkdirSync(path.dirname(dest),{recursive:true});fs.copyFileSync(file,dest);

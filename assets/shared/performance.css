@@ -19,3 +19,33 @@
  .image-loading.is-loading-visible,.image-arrived{animation:none}
  .next-work-card,.hero a,.contact-footer a,.study-nav a{transition:none;translate:none}
 }
+
+/* Small interaction cues; no scroll listeners or continuous decorative loops. */
+.hero .button{transition:translate .18s ease,scale .12s ease,box-shadow .18s ease,opacity .16s ease}
+.hero .button:active{scale:.97;translate:0 0}
+.contact-links :is(a,button){transition:translate .18s ease,opacity .16s ease}
+.contact-links img{transition:rotate .18s ease}
+:is(#hero-navigation,#study-navigation) a{
+ background-image:linear-gradient(currentColor,currentColor);background-repeat:no-repeat;
+ background-position:left bottom;background-size:0 1px;
+ transition:background-size .2s ease,opacity .16s ease;
+}
+.section-works a{transition:opacity .16s ease,scale .12s ease}
+.section-works a:active{scale:.97}
+@media(hover:hover){
+ .hero .button:hover{translate:0 -2px;box-shadow:0 5px 14px #00000012}
+ .contact-links :is(a,button):hover{translate:0 -2px}
+ .contact-links :is(a,button):hover img{rotate:-5deg}
+ :is(#hero-navigation,#study-navigation) a:hover{background-size:100% 1px}
+ .section-works a:hover{opacity:.8}
+}
+:is(.hero .button,.section-works a,.next-work-card,.contact-links a,.contact-links button,#hero-navigation a,#study-navigation a):focus-visible{
+ outline:2px solid #5079b6;outline-offset:5px;
+}
+@media(prefers-reduced-motion:reduce){
+ .hero .button,.contact-links :is(a,button),.contact-links img,
+ :is(#hero-navigation,#study-navigation) a,.section-works a{transition:none}
+ .hero .button:hover,.contact-links :is(a,button):hover{translate:none}
+ .hero .button:active,.section-works a:active{scale:none}
+ .contact-links :is(a,button):hover img{rotate:none}
+}
