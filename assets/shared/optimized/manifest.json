@@ -1,0 +1,827 @@
+{
+  "sections/footer/assets/0dbfc.png": {
+    "file": "assets/shared/optimized/37860e1443216216a1f6.webp",
+    "width": 626,
+    "height": 626
+  },
+  "sections/footer/assets/0f82b.png": {
+    "file": "assets/shared/optimized/f3d15e102be491cb4ac8.webp",
+    "width": 1080,
+    "height": 1080
+  },
+  "sections/footer/assets/21e48.png": {
+    "file": "assets/shared/optimized/2dc604289a9075351386.webp",
+    "width": 300,
+    "height": 300
+  },
+  "sections/footer/assets/97be1.png": {
+    "file": "assets/shared/optimized/be58816214d374aba433.webp",
+    "width": 2172,
+    "height": 724
+  },
+  "sections/footer/assets/a6dbd.png": {
+    "file": "assets/shared/optimized/30bdd25c6745d859424b.webp",
+    "width": 736,
+    "height": 736
+  },
+  "sections/footer/assets/d547b.png": {
+    "file": "assets/shared/optimized/9fbaf1862cca932fa456.webp",
+    "width": 980,
+    "height": 980
+  },
+  "sections/hero/assets/bouquet-hero.png": {
+    "file": "assets/shared/optimized/60bb15294e03b2953ed0.webp",
+    "width": 1200,
+    "height": 750
+  },
+  "sections/hero/assets/hero.png": {
+    "file": "assets/shared/optimized/0b28b9a733faf6e91413.webp",
+    "width": 1585,
+    "height": 992
+  },
+  "sections/life-beyond-screen/assets/42e83.png": {
+    "file": "assets/shared/optimized/66f6cb82bf3d8f6da97b.webp",
+    "width": 1200,
+    "height": 1600
+  },
+  "sections/life-beyond-screen/assets/47c16.png": {
+    "file": "assets/shared/optimized/b5f9c99edc09929814d8.webp",
+    "width": 590,
+    "height": 1046
+  },
+  "sections/life-beyond-screen/assets/82cf4.png": {
+    "file": "assets/shared/optimized/c8ed503eb726455ad0e6.webp",
+    "width": 1200,
+    "height": 1600
+  },
+  "sections/life-beyond-screen/assets/9bf2d.png": {
+    "file": "assets/shared/optimized/72f32048de8c852b4641.webp",
+    "width": 1200,
+    "height": 1600
+  },
+  "sections/life-beyond-screen/assets/c7311.png": {
+    "file": "assets/shared/optimized/d4acabfcf2cdb163a478.webp",
+    "width": 1600,
+    "height": 1200
+  },
+  "sections/life-beyond-screen/assets/d1549.png": {
+    "file": "assets/shared/optimized/0c6dd26d90ef2ada7f9e.webp",
+    "width": 1200,
+    "height": 1600
+  },
+  "sections/life-beyond-screen/assets/d9b36.png": {
+    "file": "assets/shared/optimized/af017d43a466622fdd52.webp",
+    "width": 900,
+    "height": 1600
+  },
+  "sections/life-beyond-screen/assets/f0781.png": {
+    "file": "assets/shared/optimized/e2b1a57b93aebe4121bc.webp",
+    "width": 720,
+    "height": 1280
+  },
+  "sections/selected-works/academic-app/assets/0dac7.png": {
+    "file": "assets/shared/optimized/65c9d3585fe041ca7e79.webp",
+    "width": 1284,
+    "height": 2778
+  },
+  "sections/selected-works/academic-app/assets/552a2.png": {
+    "file": "assets/shared/optimized/c6ee0199fe385df17f03.webp",
+    "width": 1659,
+    "height": 948
+  },
+  "sections/selected-works/academic-app/assets/980a5.png": {
+    "file": "assets/shared/optimized/21a68a50e3d35c544045.webp",
+    "width": 816,
+    "height": 1926
+  },
+  "sections/selected-works/academic-app/assets/mobile-card.png": {
+    "file": "assets/shared/optimized/21a68a50e3d35c544045.webp",
+    "width": 816,
+    "height": 1926
+  },
+  "sections/selected-works/manzilchaser/assets/04d8e.png": {
+    "file": "assets/shared/optimized/c50a56f96bf48008532e.webp",
+    "width": 1674,
+    "height": 939
+  },
+  "sections/selected-works/manzilchaser/assets/cd7d8.png": {
+    "file": "assets/shared/optimized/55eb508944d60dae07f5.webp",
+    "width": 1546,
+    "height": 1017
+  },
+  "sections/selected-works/manzilchaser/assets/da5f4.png": {
+    "file": "assets/shared/optimized/3c0cec880f8cedc1b46f.webp",
+    "width": 1638,
+    "height": 960
+  },
+  "sections/selected-works/manzilchaser/assets/f3f0d.png": {
+    "file": "assets/shared/optimized/5376270c02e88008cf1d.webp",
+    "width": 816,
+    "height": 1926
+  },
+  "sections/selected-works/manzilchaser/assets/laptop-card.png": {
+    "file": "assets/shared/optimized/c50a56f96bf48008532e.webp",
+    "width": 1674,
+    "height": 939
+  },
+  "sections/selected-works/manzilchaser/assets/mobile-card.png": {
+    "file": "assets/shared/optimized/5376270c02e88008cf1d.webp",
+    "width": 816,
+    "height": 1926
+  },
+  "sections/selected-works/parkease/assets/4a04c.png": {
+    "file": "assets/shared/optimized/7072e5e88b63d190832c.webp",
+    "width": 1672,
+    "height": 941
+  },
+  "sections/selected-works/parkease/assets/89115.png": {
+    "file": "assets/shared/optimized/5b849d50a8706b3eb0ef.webp",
+    "width": 816,
+    "height": 1927
+  },
+  "sections/selected-works/parkease/assets/db913.png": {
+    "file": "assets/shared/optimized/83ef83d02f4431d48037.webp",
+    "width": 1284,
+    "height": 2778
+  },
+  "sections/selected-works/parkease/assets/mobile-card.png": {
+    "file": "assets/shared/optimized/5b849d50a8706b3eb0ef.webp",
+    "width": 816,
+    "height": 1927
+  },
+  "sections/selected-works/vasthra-shree/assets/0591c.png": {
+    "file": "assets/shared/optimized/12acd7e674ee06e3836c.webp",
+    "width": 328,
+    "height": 492
+  },
+  "sections/selected-works/vasthra-shree/assets/0dee5.png": {
+    "file": "assets/shared/optimized/4f9b8ccb4ec1f7a508d4.webp",
+    "width": 316,
+    "height": 562
+  },
+  "sections/selected-works/vasthra-shree/assets/0f496.png": {
+    "file": "assets/shared/optimized/5e2ad8621f11d778ce79.webp",
+    "width": 640,
+    "height": 148
+  },
+  "sections/selected-works/vasthra-shree/assets/12e94.png": {
+    "file": "assets/shared/optimized/fcc3e2edbdea52fcc34c.webp",
+    "width": 433,
+    "height": 577
+  },
+  "sections/selected-works/vasthra-shree/assets/325b6.png": {
+    "file": "assets/shared/optimized/fbbd367a4d8b9bb74add.webp",
+    "width": 1536,
+    "height": 1024
+  },
+  "sections/selected-works/vasthra-shree/assets/49293.png": {
+    "file": "assets/shared/optimized/f09c3fc065b6d83d37de.webp",
+    "width": 365,
+    "height": 547
+  },
+  "sections/selected-works/vasthra-shree/assets/5ac7d.png": {
+    "file": "assets/shared/optimized/7216de1ce5183a718382.webp",
+    "width": 365,
+    "height": 547
+  },
+  "sections/selected-works/vasthra-shree/assets/6d661.png": {
+    "file": "assets/shared/optimized/e5281c352075edb9c205.webp",
+    "width": 500,
+    "height": 500
+  },
+  "sections/selected-works/vasthra-shree/assets/7284d.png": {
+    "file": "assets/shared/optimized/989398a9095c73e8ca23.webp",
+    "width": 387,
+    "height": 516
+  },
+  "sections/selected-works/vasthra-shree/assets/77d8c.png": {
+    "file": "assets/shared/optimized/7bd255d3fcdd895df64b.webp",
+    "width": 422,
+    "height": 591
+  },
+  "sections/selected-works/vasthra-shree/assets/7ae7c.png": {
+    "file": "assets/shared/optimized/53f6df76dd5efad4fcb6.webp",
+    "width": 500,
+    "height": 500
+  },
+  "sections/selected-works/vasthra-shree/assets/7bb49.png": {
+    "file": "assets/shared/optimized/49fa72f532199badc243.webp",
+    "width": 408,
+    "height": 612
+  },
+  "sections/selected-works/vasthra-shree/assets/8d559.png": {
+    "file": "assets/shared/optimized/5582e0e13902fe652a7d.webp",
+    "width": 381,
+    "height": 524
+  },
+  "sections/selected-works/vasthra-shree/assets/97cb1.png": {
+    "file": "assets/shared/optimized/76770d451355cf49f931.webp",
+    "width": 365,
+    "height": 547
+  },
+  "sections/selected-works/vasthra-shree/assets/9f911.png": {
+    "file": "assets/shared/optimized/700badcfa5d106fd1854.webp",
+    "width": 816,
+    "height": 1926
+  },
+  "sections/selected-works/vasthra-shree/assets/a510d.png": {
+    "file": "assets/shared/optimized/e7c315b6d394056f9999.webp",
+    "width": 656,
+    "height": 437
+  },
+  "sections/selected-works/vasthra-shree/assets/aa2ca.png": {
+    "file": "assets/shared/optimized/c0ebcce693c42b09fb3d.webp",
+    "width": 1536,
+    "height": 1024
+  },
+  "sections/selected-works/vasthra-shree/assets/ba65c.png": {
+    "file": "assets/shared/optimized/5d067c78dfe4e0892b21.webp",
+    "width": 360,
+    "height": 800
+  },
+  "sections/selected-works/vasthra-shree/assets/bada9.png": {
+    "file": "assets/shared/optimized/abf26aba6b1aa1728081.webp",
+    "width": 360,
+    "height": 800
+  },
+  "sections/selected-works/vasthra-shree/assets/be74c.png": {
+    "file": "assets/shared/optimized/8454786d8235063a49ab.webp",
+    "width": 1648,
+    "height": 954
+  },
+  "sections/selected-works/vasthra-shree/assets/c3a41.png": {
+    "file": "assets/shared/optimized/abde7132046dfb2bea06.webp",
+    "width": 422,
+    "height": 591
+  },
+  "sections/selected-works/vasthra-shree/assets/ccfb3.png": {
+    "file": "assets/shared/optimized/a3524903742fff6192cf.webp",
+    "width": 365,
+    "height": 547
+  },
+  "sections/selected-works/vasthra-shree/assets/d0022.png": {
+    "file": "assets/shared/optimized/cf602225719991f85917.webp",
+    "width": 1200,
+    "height": 1680
+  },
+  "sections/selected-works/vasthra-shree/assets/ee27f.png": {
+    "file": "assets/shared/optimized/2f3d39cd1cfbdcd9df15.webp",
+    "width": 853,
+    "height": 1280
+  },
+  "sections/selected-works/vasthra-shree/assets/mobile-card.png": {
+    "file": "assets/shared/optimized/700badcfa5d106fd1854.webp",
+    "width": 816,
+    "height": 1926
+  },
+  "case-studies/manzilchaser/assets/01-hero/4f44f.png": {
+    "file": "assets/shared/optimized/6c4aa637eef149eac7f9.webp",
+    "width": 1447,
+    "height": 1087
+  },
+  "case-studies/manzilchaser/assets/02-the-problem/94c87.png": {
+    "file": "assets/shared/optimized/a5df27b94b191f7edc75.webp",
+    "width": 1536,
+    "height": 1024
+  },
+  "case-studies/manzilchaser/assets/03-what-i-found/b8ff2.png": {
+    "file": "assets/shared/optimized/44732e8e1bc62118feb1.webp",
+    "width": 1774,
+    "height": 887
+  },
+  "case-studies/manzilchaser/assets/04-how-i-decided/03543.png": {
+    "file": "assets/shared/optimized/332b27af87959b5d31b2.webp",
+    "width": 2172,
+    "height": 724
+  },
+  "case-studies/manzilchaser/assets/05-the-nine-decisions/0eaaa.png": {
+    "file": "assets/shared/optimized/a14d574ee43825721080.webp",
+    "width": 2172,
+    "height": 724
+  },
+  "case-studies/manzilchaser/assets/06-part-1-whole-journey/23ea4.png": {
+    "file": "assets/shared/optimized/d7fadeab91f53933cf1f.webp",
+    "width": 615,
+    "height": 443
+  },
+  "case-studies/manzilchaser/assets/06-part-1-whole-journey/bffbe.png": {
+    "file": "assets/shared/optimized/46563e4a9ed97211fd64.webp",
+    "width": 1774,
+    "height": 887
+  },
+  "case-studies/manzilchaser/assets/07-part-2-class-type/3f932.png": {
+    "file": "assets/shared/optimized/028316376c7e4e475a93.webp",
+    "width": 1893,
+    "height": 831
+  },
+  "case-studies/manzilchaser/assets/07-part-2-class-type/42807.png": {
+    "file": "assets/shared/optimized/617af33162929b3b546d.webp",
+    "width": 623,
+    "height": 448
+  },
+  "case-studies/manzilchaser/assets/07-part-2-class-type/938df.png": {
+    "file": "assets/shared/optimized/aeda50f82aadb23c022f.webp",
+    "width": 615,
+    "height": 437
+  },
+  "case-studies/manzilchaser/assets/08-part-2-path-guide/2455a.png": {
+    "file": "assets/shared/optimized/ad88b865da30d42f16ab.webp",
+    "width": 1891,
+    "height": 831
+  },
+  "case-studies/manzilchaser/assets/08-part-2-path-guide/cac44.png": {
+    "file": "assets/shared/optimized/d64ad186bd83a9298cc6.webp",
+    "width": 612,
+    "height": 447
+  },
+  "case-studies/manzilchaser/assets/09-part-2-doubt-solver/1e301.png": {
+    "file": "assets/shared/optimized/78999bc767af94506fc5.webp",
+    "width": 615,
+    "height": 444
+  },
+  "case-studies/manzilchaser/assets/09-part-2-doubt-solver/6616e.png": {
+    "file": "assets/shared/optimized/4ae3a2c02f67c0f48ff1.webp",
+    "width": 615,
+    "height": 442
+  },
+  "case-studies/manzilchaser/assets/09-part-2-doubt-solver/ab873.png": {
+    "file": "assets/shared/optimized/8e2c3c79d1e6ad841f8e.webp",
+    "width": 1920,
+    "height": 819
+  },
+  "case-studies/manzilchaser/assets/10-part-3-class-types/464ff.png": {
+    "file": "assets/shared/optimized/936c07d96d772ea5cd7c.webp",
+    "width": 1944,
+    "height": 809
+  },
+  "case-studies/manzilchaser/assets/10-part-3-class-types/b7fff.png": {
+    "file": "assets/shared/optimized/32f5cf6a49172a611943.webp",
+    "width": 629,
+    "height": 489
+  },
+  "case-studies/manzilchaser/assets/11-part-3-light-pass/a8e64.png": {
+    "file": "assets/shared/optimized/c83466ec982896567868.webp",
+    "width": 621,
+    "height": 457
+  },
+  "case-studies/manzilchaser/assets/11-part-3-light-pass/bfeff.png": {
+    "file": "assets/shared/optimized/086ba9f94d24c6f2f775.webp",
+    "width": 1920,
+    "height": 819
+  },
+  "case-studies/manzilchaser/assets/12-part-3-compare-courses/b35c8.png": {
+    "file": "assets/shared/optimized/7f923b7c61716cd3374c.webp",
+    "width": 623,
+    "height": 454
+  },
+  "case-studies/manzilchaser/assets/12-part-3-compare-courses/b6b26.png": {
+    "file": "assets/shared/optimized/685a01341e72e94f3cdf.webp",
+    "width": 1920,
+    "height": 819
+  },
+  "case-studies/manzilchaser/assets/13-part-4-simple-steps/77988.png": {
+    "file": "assets/shared/optimized/8cdb53875012a5b437ee.webp",
+    "width": 1842,
+    "height": 854
+  },
+  "case-studies/manzilchaser/assets/13-part-4-simple-steps/dc9fc.png": {
+    "file": "assets/shared/optimized/5c48c4d82da72d77f60b.webp",
+    "width": 621,
+    "height": 442
+  },
+  "case-studies/manzilchaser/assets/14-part-4-menu/1a14b.png": {
+    "file": "assets/shared/optimized/ee3420d063264d0b7fbb.webp",
+    "width": 2660,
+    "height": 1764
+  },
+  "case-studies/manzilchaser/assets/14-part-4-menu/4f8f5.png": {
+    "file": "assets/shared/optimized/bd4384294e6dcd4507c4.webp",
+    "width": 1396,
+    "height": 451
+  },
+  "case-studies/manzilchaser/assets/14-part-4-menu/56be5.png": {
+    "file": "assets/shared/optimized/8fe348aa442864cce615.webp",
+    "width": 2660,
+    "height": 1764
+  },
+  "case-studies/vasthra-shree/assets/decision-1-location-first-home/0591c.png": {
+    "file": "assets/shared/optimized/12acd7e674ee06e3836c.webp",
+    "width": 328,
+    "height": 492
+  },
+  "case-studies/vasthra-shree/assets/decision-1-location-first-home/0dee5.png": {
+    "file": "assets/shared/optimized/4f9b8ccb4ec1f7a508d4.webp",
+    "width": 316,
+    "height": 562
+  },
+  "case-studies/vasthra-shree/assets/decision-1-location-first-home/0f496.png": {
+    "file": "assets/shared/optimized/5e2ad8621f11d778ce79.webp",
+    "width": 640,
+    "height": 148
+  },
+  "case-studies/vasthra-shree/assets/decision-1-location-first-home/12e94.png": {
+    "file": "assets/shared/optimized/fcc3e2edbdea52fcc34c.webp",
+    "width": 433,
+    "height": 577
+  },
+  "case-studies/vasthra-shree/assets/decision-1-location-first-home/325b6.png": {
+    "file": "assets/shared/optimized/fbbd367a4d8b9bb74add.webp",
+    "width": 1536,
+    "height": 1024
+  },
+  "case-studies/vasthra-shree/assets/decision-1-location-first-home/49293.png": {
+    "file": "assets/shared/optimized/f09c3fc065b6d83d37de.webp",
+    "width": 365,
+    "height": 547
+  },
+  "case-studies/vasthra-shree/assets/decision-1-location-first-home/5ac7d.png": {
+    "file": "assets/shared/optimized/7216de1ce5183a718382.webp",
+    "width": 365,
+    "height": 547
+  },
+  "case-studies/vasthra-shree/assets/decision-1-location-first-home/6d661.png": {
+    "file": "assets/shared/optimized/e5281c352075edb9c205.webp",
+    "width": 500,
+    "height": 500
+  },
+  "case-studies/vasthra-shree/assets/decision-1-location-first-home/7284d.png": {
+    "file": "assets/shared/optimized/989398a9095c73e8ca23.webp",
+    "width": 387,
+    "height": 516
+  },
+  "case-studies/vasthra-shree/assets/decision-1-location-first-home/77d8c.png": {
+    "file": "assets/shared/optimized/7bd255d3fcdd895df64b.webp",
+    "width": 422,
+    "height": 591
+  },
+  "case-studies/vasthra-shree/assets/decision-1-location-first-home/7ae7c.png": {
+    "file": "assets/shared/optimized/53f6df76dd5efad4fcb6.webp",
+    "width": 500,
+    "height": 500
+  },
+  "case-studies/vasthra-shree/assets/decision-1-location-first-home/7bb49.png": {
+    "file": "assets/shared/optimized/49fa72f532199badc243.webp",
+    "width": 408,
+    "height": 612
+  },
+  "case-studies/vasthra-shree/assets/decision-1-location-first-home/8d559.png": {
+    "file": "assets/shared/optimized/5582e0e13902fe652a7d.webp",
+    "width": 381,
+    "height": 524
+  },
+  "case-studies/vasthra-shree/assets/decision-1-location-first-home/97cb1.png": {
+    "file": "assets/shared/optimized/76770d451355cf49f931.webp",
+    "width": 365,
+    "height": 547
+  },
+  "case-studies/vasthra-shree/assets/decision-1-location-first-home/a510d.png": {
+    "file": "assets/shared/optimized/e7c315b6d394056f9999.webp",
+    "width": 656,
+    "height": 437
+  },
+  "case-studies/vasthra-shree/assets/decision-1-location-first-home/aa2ca.png": {
+    "file": "assets/shared/optimized/c0ebcce693c42b09fb3d.webp",
+    "width": 1536,
+    "height": 1024
+  },
+  "case-studies/vasthra-shree/assets/decision-1-location-first-home/c3a41.png": {
+    "file": "assets/shared/optimized/abde7132046dfb2bea06.webp",
+    "width": 422,
+    "height": 591
+  },
+  "case-studies/vasthra-shree/assets/decision-1-location-first-home/ccfb3.png": {
+    "file": "assets/shared/optimized/a3524903742fff6192cf.webp",
+    "width": 365,
+    "height": 547
+  },
+  "case-studies/vasthra-shree/assets/decision-1-location-first-home/d0022.png": {
+    "file": "assets/shared/optimized/cf602225719991f85917.webp",
+    "width": 1200,
+    "height": 1680
+  },
+  "case-studies/vasthra-shree/assets/decision-1-location-first-home/ee27f.png": {
+    "file": "assets/shared/optimized/2f3d39cd1cfbdcd9df15.webp",
+    "width": 853,
+    "height": 1280
+  },
+  "case-studies/vasthra-shree/assets/decision-2-store-focused-shopping/0dee5.png": {
+    "file": "assets/shared/optimized/4f9b8ccb4ec1f7a508d4.webp",
+    "width": 316,
+    "height": 562
+  },
+  "case-studies/vasthra-shree/assets/decision-2-store-focused-shopping/6b15c.png": {
+    "file": "assets/shared/optimized/06c64efaf70eceabfa21.webp",
+    "width": 1024,
+    "height": 1024
+  },
+  "case-studies/vasthra-shree/assets/decision-2-store-focused-shopping/a510d.png": {
+    "file": "assets/shared/optimized/e7c315b6d394056f9999.webp",
+    "width": 656,
+    "height": 437
+  },
+  "case-studies/vasthra-shree/assets/decision-2-store-focused-shopping/d0022.png": {
+    "file": "assets/shared/optimized/cf602225719991f85917.webp",
+    "width": 1200,
+    "height": 1680
+  },
+  "case-studies/vasthra-shree/assets/decision-2-store-focused-shopping/ecacd.png": {
+    "file": "assets/shared/optimized/5e391e42e14a2e818eea.webp",
+    "width": 418,
+    "height": 549
+  },
+  "case-studies/vasthra-shree/assets/decision-2-store-focused-shopping/f1938.png": {
+    "file": "assets/shared/optimized/134ea0df5f98fbb8be9a.webp",
+    "width": 1024,
+    "height": 1024
+  },
+  "case-studies/vasthra-shree/assets/decision-3-short-checkout/0dee5.png": {
+    "file": "assets/shared/optimized/4f9b8ccb4ec1f7a508d4.webp",
+    "width": 316,
+    "height": 562
+  },
+  "case-studies/vasthra-shree/assets/decision-3-short-checkout/f1938.png": {
+    "file": "assets/shared/optimized/134ea0df5f98fbb8be9a.webp",
+    "width": 1024,
+    "height": 1024
+  },
+  "case-studies/vasthra-shree/assets/design-exploration/13281.png": {
+    "file": "assets/shared/optimized/e28ad3d5e5deb5b9b6a3.webp",
+    "width": 2146,
+    "height": 733
+  },
+  "case-studies/vasthra-shree/assets/final-experience/d21e5.png": {
+    "file": "assets/shared/optimized/a197b571a4762c9e65ea.webp",
+    "width": 1882,
+    "height": 836
+  },
+  "case-studies/vasthra-shree/assets/hero/0591c.png": {
+    "file": "assets/shared/optimized/12acd7e674ee06e3836c.webp",
+    "width": 328,
+    "height": 492
+  },
+  "case-studies/vasthra-shree/assets/hero/0dee5.png": {
+    "file": "assets/shared/optimized/4f9b8ccb4ec1f7a508d4.webp",
+    "width": 316,
+    "height": 562
+  },
+  "case-studies/vasthra-shree/assets/hero/0f496.png": {
+    "file": "assets/shared/optimized/5e2ad8621f11d778ce79.webp",
+    "width": 640,
+    "height": 148
+  },
+  "case-studies/vasthra-shree/assets/hero/12e94.png": {
+    "file": "assets/shared/optimized/fcc3e2edbdea52fcc34c.webp",
+    "width": 433,
+    "height": 577
+  },
+  "case-studies/vasthra-shree/assets/hero/325b6.png": {
+    "file": "assets/shared/optimized/fbbd367a4d8b9bb74add.webp",
+    "width": 1536,
+    "height": 1024
+  },
+  "case-studies/vasthra-shree/assets/hero/49293.png": {
+    "file": "assets/shared/optimized/f09c3fc065b6d83d37de.webp",
+    "width": 365,
+    "height": 547
+  },
+  "case-studies/vasthra-shree/assets/hero/5ac7d.png": {
+    "file": "assets/shared/optimized/7216de1ce5183a718382.webp",
+    "width": 365,
+    "height": 547
+  },
+  "case-studies/vasthra-shree/assets/hero/6d661.png": {
+    "file": "assets/shared/optimized/e5281c352075edb9c205.webp",
+    "width": 500,
+    "height": 500
+  },
+  "case-studies/vasthra-shree/assets/hero/7284d.png": {
+    "file": "assets/shared/optimized/989398a9095c73e8ca23.webp",
+    "width": 387,
+    "height": 516
+  },
+  "case-studies/vasthra-shree/assets/hero/77d8c.png": {
+    "file": "assets/shared/optimized/7bd255d3fcdd895df64b.webp",
+    "width": 422,
+    "height": 591
+  },
+  "case-studies/vasthra-shree/assets/hero/7ae7c.png": {
+    "file": "assets/shared/optimized/53f6df76dd5efad4fcb6.webp",
+    "width": 500,
+    "height": 500
+  },
+  "case-studies/vasthra-shree/assets/hero/7bb49.png": {
+    "file": "assets/shared/optimized/49fa72f532199badc243.webp",
+    "width": 408,
+    "height": 612
+  },
+  "case-studies/vasthra-shree/assets/hero/8d559.png": {
+    "file": "assets/shared/optimized/5582e0e13902fe652a7d.webp",
+    "width": 381,
+    "height": 524
+  },
+  "case-studies/vasthra-shree/assets/hero/97cb1.png": {
+    "file": "assets/shared/optimized/76770d451355cf49f931.webp",
+    "width": 365,
+    "height": 547
+  },
+  "case-studies/vasthra-shree/assets/hero/a510d.png": {
+    "file": "assets/shared/optimized/e7c315b6d394056f9999.webp",
+    "width": 656,
+    "height": 437
+  },
+  "case-studies/vasthra-shree/assets/hero/aa2ca.png": {
+    "file": "assets/shared/optimized/c0ebcce693c42b09fb3d.webp",
+    "width": 1536,
+    "height": 1024
+  },
+  "case-studies/vasthra-shree/assets/hero/ba65c.png": {
+    "file": "assets/shared/optimized/5d067c78dfe4e0892b21.webp",
+    "width": 360,
+    "height": 800
+  },
+  "case-studies/vasthra-shree/assets/hero/bada9.png": {
+    "file": "assets/shared/optimized/abf26aba6b1aa1728081.webp",
+    "width": 360,
+    "height": 800
+  },
+  "case-studies/vasthra-shree/assets/hero/c3a41.png": {
+    "file": "assets/shared/optimized/abde7132046dfb2bea06.webp",
+    "width": 422,
+    "height": 591
+  },
+  "case-studies/vasthra-shree/assets/hero/ccfb3.png": {
+    "file": "assets/shared/optimized/a3524903742fff6192cf.webp",
+    "width": 365,
+    "height": 547
+  },
+  "case-studies/vasthra-shree/assets/hero/d0022.png": {
+    "file": "assets/shared/optimized/cf602225719991f85917.webp",
+    "width": 1200,
+    "height": 1680
+  },
+  "case-studies/vasthra-shree/assets/hero/ee27f.png": {
+    "file": "assets/shared/optimized/2f3d39cd1cfbdcd9df15.webp",
+    "width": 853,
+    "height": 1280
+  },
+  "case-studies/vasthra-shree/assets/research-and-insights/04f76.png": {
+    "file": "assets/shared/optimized/4615da2ac631d74e0225.webp",
+    "width": 201,
+    "height": 148
+  },
+  "case-studies/vasthra-shree/assets/the-final-experience/0591c.png": {
+    "file": "assets/shared/optimized/12acd7e674ee06e3836c.webp",
+    "width": 328,
+    "height": 492
+  },
+  "case-studies/vasthra-shree/assets/the-final-experience/0dee5.png": {
+    "file": "assets/shared/optimized/4f9b8ccb4ec1f7a508d4.webp",
+    "width": 316,
+    "height": 562
+  },
+  "case-studies/vasthra-shree/assets/the-final-experience/0f496.png": {
+    "file": "assets/shared/optimized/5e2ad8621f11d778ce79.webp",
+    "width": 640,
+    "height": 148
+  },
+  "case-studies/vasthra-shree/assets/the-final-experience/12e94.png": {
+    "file": "assets/shared/optimized/fcc3e2edbdea52fcc34c.webp",
+    "width": 433,
+    "height": 577
+  },
+  "case-studies/vasthra-shree/assets/the-final-experience/24870.png": {
+    "file": "assets/shared/optimized/30dbb6ac66b55b84b6a7.webp",
+    "width": 1024,
+    "height": 1536
+  },
+  "case-studies/vasthra-shree/assets/the-final-experience/325b6.png": {
+    "file": "assets/shared/optimized/fbbd367a4d8b9bb74add.webp",
+    "width": 1536,
+    "height": 1024
+  },
+  "case-studies/vasthra-shree/assets/the-final-experience/3813f.png": {
+    "file": "assets/shared/optimized/6d0727c64916549464aa.webp",
+    "width": 1122,
+    "height": 1402
+  },
+  "case-studies/vasthra-shree/assets/the-final-experience/49293.png": {
+    "file": "assets/shared/optimized/f09c3fc065b6d83d37de.webp",
+    "width": 365,
+    "height": 547
+  },
+  "case-studies/vasthra-shree/assets/the-final-experience/5ac7d.png": {
+    "file": "assets/shared/optimized/7216de1ce5183a718382.webp",
+    "width": 365,
+    "height": 547
+  },
+  "case-studies/vasthra-shree/assets/the-final-experience/6b15c.png": {
+    "file": "assets/shared/optimized/06c64efaf70eceabfa21.webp",
+    "width": 1024,
+    "height": 1024
+  },
+  "case-studies/vasthra-shree/assets/the-final-experience/6d661.png": {
+    "file": "assets/shared/optimized/e5281c352075edb9c205.webp",
+    "width": 500,
+    "height": 500
+  },
+  "case-studies/vasthra-shree/assets/the-final-experience/7284d.png": {
+    "file": "assets/shared/optimized/989398a9095c73e8ca23.webp",
+    "width": 387,
+    "height": 516
+  },
+  "case-studies/vasthra-shree/assets/the-final-experience/77d8c.png": {
+    "file": "assets/shared/optimized/7bd255d3fcdd895df64b.webp",
+    "width": 422,
+    "height": 591
+  },
+  "case-studies/vasthra-shree/assets/the-final-experience/7ae7c.png": {
+    "file": "assets/shared/optimized/53f6df76dd5efad4fcb6.webp",
+    "width": 500,
+    "height": 500
+  },
+  "case-studies/vasthra-shree/assets/the-final-experience/7bb49.png": {
+    "file": "assets/shared/optimized/49fa72f532199badc243.webp",
+    "width": 408,
+    "height": 612
+  },
+  "case-studies/vasthra-shree/assets/the-final-experience/8308c.png": {
+    "file": "assets/shared/optimized/624013a658a87c418267.webp",
+    "width": 1114,
+    "height": 1412
+  },
+  "case-studies/vasthra-shree/assets/the-final-experience/8d559.png": {
+    "file": "assets/shared/optimized/5582e0e13902fe652a7d.webp",
+    "width": 381,
+    "height": 524
+  },
+  "case-studies/vasthra-shree/assets/the-final-experience/93c9a.png": {
+    "file": "assets/shared/optimized/dd2b8432c28910f00dea.webp",
+    "width": 1122,
+    "height": 1402
+  },
+  "case-studies/vasthra-shree/assets/the-final-experience/97cb1.png": {
+    "file": "assets/shared/optimized/76770d451355cf49f931.webp",
+    "width": 365,
+    "height": 547
+  },
+  "case-studies/vasthra-shree/assets/the-final-experience/9b4ec.png": {
+    "file": "assets/shared/optimized/a8e6ec1d2b9e06074256.webp",
+    "width": 1131,
+    "height": 1391
+  },
+  "case-studies/vasthra-shree/assets/the-final-experience/a510d.png": {
+    "file": "assets/shared/optimized/e7c315b6d394056f9999.webp",
+    "width": 656,
+    "height": 437
+  },
+  "case-studies/vasthra-shree/assets/the-final-experience/aa2ca.png": {
+    "file": "assets/shared/optimized/c0ebcce693c42b09fb3d.webp",
+    "width": 1536,
+    "height": 1024
+  },
+  "case-studies/vasthra-shree/assets/the-final-experience/c3a41.png": {
+    "file": "assets/shared/optimized/abde7132046dfb2bea06.webp",
+    "width": 422,
+    "height": 591
+  },
+  "case-studies/vasthra-shree/assets/the-final-experience/ccfb3.png": {
+    "file": "assets/shared/optimized/a3524903742fff6192cf.webp",
+    "width": 365,
+    "height": 547
+  },
+  "case-studies/vasthra-shree/assets/the-final-experience/d0022.png": {
+    "file": "assets/shared/optimized/cf602225719991f85917.webp",
+    "width": 1200,
+    "height": 1680
+  },
+  "case-studies/vasthra-shree/assets/the-final-experience/ecacd.png": {
+    "file": "assets/shared/optimized/5e391e42e14a2e818eea.webp",
+    "width": 418,
+    "height": 549
+  },
+  "case-studies/vasthra-shree/assets/the-final-experience/ee27f.png": {
+    "file": "assets/shared/optimized/2f3d39cd1cfbdcd9df15.webp",
+    "width": 853,
+    "height": 1280
+  },
+  "case-studies/vasthra-shree/assets/the-final-experience/efda7.png": {
+    "file": "assets/shared/optimized/da098138ae0f5c8f8229.webp",
+    "width": 1122,
+    "height": 1402
+  },
+  "case-studies/vasthra-shree/assets/the-final-experience/f1938.png": {
+    "file": "assets/shared/optimized/134ea0df5f98fbb8be9a.webp",
+    "width": 1024,
+    "height": 1024
+  },
+  "case-studies/vasthra-shree/assets/the-final-experience/fe47d.png": {
+    "file": "assets/shared/optimized/acaff243b4f418fbd14c.webp",
+    "width": 320,
+    "height": 480
+  },
+  "case-studies/vasthra-shree/assets/the-opportunity/39441.png": {
+    "file": "assets/shared/optimized/89f9660d94e2773e0fdb.webp",
+    "width": 1920,
+    "height": 819
+  }
+}

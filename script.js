@@ -3,6 +3,7 @@ resizeDesign();
 window.addEventListener('resize', resizeDesign);
 import './sections/life-beyond-screen/script.js';
 import './assets/shared/smooth-scroll.js';
+import './assets/shared/hero-media.js';
 const notice = document.querySelector('#notice');
 function showNotice(message) {
   document.querySelector('#notice-text').textContent = message;

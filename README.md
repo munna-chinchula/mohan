@@ -14,7 +14,7 @@ Original images, icons, video and shared scripts are included. Shared artwork st
 
 ## Preview and check
 
-Run `node server.mjs` and open http://127.0.0.1:5173. No package installation is required.
+Run `node build.mjs`, then `node server.mjs` and open http://127.0.0.1:5173. Rebuild after editing source files. No package installation is required.
 
 Run `node build.mjs` and `node scripts/check-site.mjs` before publishing. The build generates index.html, both local case-study pages and dist/. Edit source fragments in the device folders, not generated pages.
 
@@ -27,3 +27,5 @@ Run `node build.mjs` and `node scripts/check-site.mjs` before publishing. The bu
 - Resume and Instagram remain pending because their destinations have not been supplied.
 
 Read [EDITING.md](EDITING.md) for editing rules and [HANDOFF.md](HANDOFF.md) for continuation notes.
+
+See [PERFORMANCE.md](PERFORMANCE.md) for image optimization, loading changes, and deployment verification. Vercel must build from the repository root using `node build.mjs` and publish `dist/`; these settings are now explicit in vercel.json.

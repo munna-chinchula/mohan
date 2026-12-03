@@ -13,7 +13,7 @@ export function renderPage(){
     let layout=fs.readFileSync(new URL(`./${mode}/case-studies/index.html`,import.meta.url),'utf8');
     const projects=JSON.parse(fs.readFileSync(new URL(`./${mode}/case-studies/projects.json`,import.meta.url),'utf8'));
     for(const {folder}of projects)layout=layout.replace(`{{card-${oldMode}:${folder}}}`,fs.readFileSync(new URL(`./${mode}/case-studies/${folder}/card.html`,import.meta.url),'utf8'));
-    section=section.replace('{{layout:'+oldMode+'}}',layout);
+    section=section.replace('{{layout:'+oldMode+'}}','<template data-responsive-group="works" data-responsive-layout="'+mode+'">'+layout+'</template>');
    }
   }else section=renderResponsiveSection({'journey':'journey-so-far','life-beyond-screen':'life-beyond-the-screen'}[name]||name);
   html=html.replace('{{'+name+'}}',section);

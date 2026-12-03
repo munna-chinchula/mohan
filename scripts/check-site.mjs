@@ -64,7 +64,7 @@ for(const file of ['index.html',studyBase+'index.html',vasthraBase+'index.html']
  const html=fs.readFileSync(file,'utf8');
  for(const url of externalStudies)if(html.split('href="'+url+'"').length-1!==3)throw Error('Missing responsive Medium links: '+file);
  for(const match of html.matchAll(/<a\b[^>]*href="https:\/\/medium\.com\/[^>]*>/g))if(!match[0].includes('target="_blank"')||!match[0].includes('rel="noopener noreferrer"'))throw Error('Medium case study must open in a new tab: '+file);
- if(!html.includes('assets/shared/smooth-scroll.css'))throw Error('Missing shared smooth-scroll styles: '+file);
+ if(!html.includes('assets/shared/bundles/'))throw Error('Missing bundled styles: '+file);
  for(const url of ['https://www.linkedin.com/in/chinchula-mohan-rao-4a4baa259/','https://medium.com/@mohanrao.chinchula'])if(!html.includes('href="'+url+'"'))throw Error('Missing contact profile: '+file);
  const emails=[...html.matchAll(/href="(https:\/\/mail\.google\.com\/mail\/\?[^"]+)"/g)];
  if(emails.length!==(file==='index.html'?2:1))throw Error('Missing email compose action: '+file);

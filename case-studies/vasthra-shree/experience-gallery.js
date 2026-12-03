@@ -1,6 +1,6 @@
 // Keep the original seven screens between two identical, non-interactive copies.
 // Recentering by one complete sequence makes either scroll direction continuous.
-document.querySelectorAll('.experience-screens').forEach(track=>{
+function initializeGallery(track){
  const group=track.querySelector('.experience-group');
  const before=group.cloneNode(true),after=group.cloneNode(true);
  for(const copy of [before,after]){copy.setAttribute('aria-hidden','true');copy.inert=true;}
@@ -68,4 +68,15 @@ document.querySelectorAll('.experience-screens').forEach(track=>{
  new IntersectionObserver(entries=>{visible=entries[0].isIntersecting;measure();resume();}).observe(track);
  document.addEventListener('visibilitychange',resume);
  syncToggle();measure();
-});
+}
+function observeGalleries(){
+ document.querySelectorAll('.experience-screens:not([data-gallery-observed])').forEach(track=>{
+  track.dataset.galleryObserved='true';
+  const observer=new IntersectionObserver(entries=>{
+   if(!entries[0].isIntersecting)return;
+   observer.disconnect();initializeGallery(track);
+  },{rootMargin:'600px'});
+  observer.observe(track);
+ });
+}
+observeGalleries();document.addEventListener('portfolio:layout-ready',observeGalleries);

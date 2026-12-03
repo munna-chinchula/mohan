@@ -1,0 +1,5 @@
+/* Skip paint/layout work below the viewport without changing document geometry. */
+.vasthra-section,.revised-chapter{content-visibility:auto;contain-intrinsic-size:auto 750px}
+.section-hero,.revised-chapter:first-child{content-visibility:visible}
+.journey-section,.life-section,.contact-footer{content-visibility:auto;contain-intrinsic-size:auto 520px}
+@media(prefers-reduced-motion:reduce){.life-track{animation:none!important}}

@@ -12,7 +12,7 @@ export function renderStudy(){
   const content=sections.filter(s=>s.kind!=='related-work').map(s=>read(base+s.folder+'/index.html')).join('\n');
   let layout=read(base+'layout.html').replace(mode==='mobile'?'{{mobile-chapters}}':'{{sections}}',content);
   if(mode==='mobile')layout=layout.replace('{{hero-laptop}}',read(base+'hero/laptop.html')).replace('{{hero-headline}}',read(base+'hero/headline.html'));
-  return '<div class="case-layout case-layout-'+mode+'">'+layout+read(base+'next-works/index.html')+'</div>';
+  return '<template data-responsive-group="study" data-responsive-layout="'+mode+'"><div class="case-layout case-layout-'+mode+'">'+layout+read(base+'next-works/index.html')+'</div></template>';
  }).join('\n');
  const footer=renderFooter('../../');
  return read('page.html').replace('{{navigation}}',read('navigation.html')).replace('{{section-styles}}',styles.join('\n')).replace('{{layouts}}',layouts).replace('{{footer}}',footer);

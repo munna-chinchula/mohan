@@ -26,13 +26,12 @@ studyHeader.addEventListener('focusin',()=>studyHeader.classList.remove('is-scro
 
 const notice=document.querySelector('#study-notice');document.addEventListener('click',event=>{const button=event.target.closest('[data-missing]');if(button){notice.querySelector('p').textContent=button.dataset.missing+' has not been added yet.';notice.showModal();}});notice.querySelector('button').addEventListener('click',()=>notice.close());
 
-document.querySelectorAll('.next-works-track').forEach(nextWorksTrack=>{
-nextWorksTrack.addEventListener('keydown',event=>{
+document.addEventListener('keydown',event=>{
+ const nextWorksTrack=event.target.closest('.next-works-track');
+ if(!nextWorksTrack)return;
  if(event.target!==nextWorksTrack||!['ArrowLeft','ArrowRight','Home','End'].includes(event.key))return;
  event.preventDefault();
  const step=nextWorksTrack.querySelector('.next-work-card').offsetWidth+20;
  const left=event.key==='Home'?0:event.key==='End'?nextWorksTrack.scrollWidth:nextWorksTrack.scrollLeft+(event.key==='ArrowRight'?step:-step);
  nextWorksTrack.scrollTo({left,behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'});
-});
-
 });
