@@ -31,8 +31,9 @@ function checkFiles(dir){for(const entry of fs.readdirSync(dir,{withFileTypes:tr
  else if(!fs.statSync(file).size)throw Error('Empty published file: '+file);
 }}
 checkFiles('dist');
-for(const file of ['portfolio-preview.png','portrait-icon.png']){
+for(const file of ['portfolio-preview-v2.png','portrait-icon-v2.png']){
  const asset='assets/shared/social/'+file;
  if(!fs.readFileSync(asset).equals(fs.readFileSync(path.join('dist',asset))))throw Error('Social asset not published: '+file);
 }
 console.log('Verified nonempty production files and Vercel build settings.');
+
