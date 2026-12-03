@@ -2,6 +2,8 @@ import fs from 'node:fs';
 import path from 'node:path';
 import {renderPage} from './render-page.mjs';
 import {renderStudy} from './case-studies/manzilchaser/render.mjs';
+import {renderVasthraStudy} from './case-studies/vasthra-shree/render.mjs';
+fs.writeFileSync('case-studies/vasthra-shree/index.html',renderVasthraStudy());
 const html=renderPage();
 const study=renderStudy();
 fs.writeFileSync('case-studies/manzilchaser/index.html',study);

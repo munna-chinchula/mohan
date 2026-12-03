@@ -1,5 +1,7 @@
 # Editing the portfolio
 
+The Vasthra Shree case study is in `case-studies/vasthra-shree/`. Its desktop, tablet and mobile folders each contain 12 named sections. Read its `EDITING.md` for section order, Figma references and shared assets. The page reuses `sections/footer/`.
+
 Run `npm run dev` and open http://localhost:5173. Run `npm run build` before publishing. The generated `index.html` files are build outputs; edit the sources below.
 
 ## Hero
