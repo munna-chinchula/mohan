@@ -39,6 +39,8 @@ if(study.includes('id="discovery"')||study.includes('id="the-parents-perspective
 if(!study.includes('data-node-id="376:13398"'))throw Error('Missing approved mobile layout');
 for(const copy of ['Only designer. I built it from zero.','No results yet. Here is what I would check next.','id="contact"'])if(!study.includes(copy))throw Error('Missing revised content: '+copy);
 const home=fs.readFileSync('index.html','utf8');
+if(/co[ -]?founder/i.test(home))throw Error('Outdated founder title on homepage');
+if(!home.includes('<span>Product Designer</span> @MANZILCHASER'))throw Error('Missing corrected Product Designer role');
 if(!home.includes('href="case-studies/manzilchaser/index.html"'))throw Error('Landing page does not link to the case study');
 for(const section of ['hero','selected-works','journey','life-beyond-screen','footer'])if(!fs.existsSync('sections/'+section+'/index.html'))throw Error('Missing landing-page section: '+section);
 const vasthraBase='case-studies/vasthra-shree/';
