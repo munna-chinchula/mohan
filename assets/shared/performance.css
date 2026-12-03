@@ -3,3 +3,19 @@
 .section-hero,.revised-chapter:first-child{content-visibility:visible}
 .journey-section,.life-section,.contact-footer{content-visibility:auto;contain-intrinsic-size:auto 520px}
 @media(prefers-reduced-motion:reduce){.life-track{animation:none!important}}
+
+/* Placeholders are painted inside existing image boxes, never over page content. */
+.image-loading{background:linear-gradient(105deg,#eeeae7 20%,#faf8f6 40%,#eeeae7 60%);background-size:240% 100%}
+.image-loading.is-loading-visible{animation:image-shimmer 1.6s ease-in-out infinite}
+.image-arrived{animation:image-arrive .28s ease-out}
+@keyframes image-shimmer{from{background-position:100% 0}to{background-position:-100% 0}}
+@keyframes image-arrive{from{opacity:.45}to{opacity:1}}
+.next-work-card{transition:translate .18s ease,box-shadow .18s ease}
+@media(hover:hover){.next-work-card:hover{translate:0 -4px;box-shadow:0 8px 20px #0000000d}}
+.next-work-card:active{translate:0 -1px}
+.hero a,.contact-footer a,.study-nav a{transition:opacity .16s ease}
+@media(hover:hover){.hero a:hover,.contact-footer a:hover,.study-nav a:hover{opacity:.75}}
+@media(prefers-reduced-motion:reduce){
+ .image-loading.is-loading-visible,.image-arrived{animation:none}
+ .next-work-card,.hero a,.contact-footer a,.study-nav a{transition:none;translate:none}
+}
