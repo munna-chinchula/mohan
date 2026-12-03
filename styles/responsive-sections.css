@@ -1,0 +1,5 @@
+/* Used only when screen-size content differs; identical fragments render once. */
+.screen-variant{display:none}
+.screen-variant-desktop{display:contents}
+@media(max-width:1199px){.screen-variant-desktop{display:none}.screen-variant-tablet{display:contents}}
+@media(max-width:760px){.screen-variant-tablet{display:none}.screen-variant-mobile{display:contents}}

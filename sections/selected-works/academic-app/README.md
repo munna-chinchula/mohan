@@ -1,5 +1,3 @@
-# Academic App
+# Shared academic-app card artwork
 
-card.html contains this project's homepage card. card.css styles it. assets/ contains its card images. Image paths in card.html are relative to the portfolio homepage.
-
-The full case study for this project has not been supplied yet.
+Original images live in assets/. Card sources moved to /desktop/case-studies/academic-app/, /tablet/case-studies/academic-app/ and /mobile/case-studies/academic-app/.

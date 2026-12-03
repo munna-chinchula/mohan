@@ -1,0 +1,87 @@
+[
+  {
+    "folder": "hero",
+    "title": "Hero",
+    "figmaNodes": [
+      "389:9644"
+    ]
+  },
+  {
+    "folder": "the-opportunity",
+    "title": "The Opportunity",
+    "figmaNodes": [
+      "389:9695"
+    ]
+  },
+  {
+    "folder": "research-and-insights",
+    "title": "Research & Insights",
+    "figmaNodes": [
+      "397:12398"
+    ]
+  },
+  {
+    "folder": "design-exploration",
+    "title": "Design Exploration",
+    "figmaNodes": [
+      "397:15275"
+    ]
+  },
+  {
+    "folder": "the-final-experience",
+    "title": "The Final Experience",
+    "figmaNodes": [
+      "398:15315"
+    ]
+  },
+  {
+    "folder": "decision-1-location-first-home",
+    "title": "Decision 1: Location-first home",
+    "figmaNodes": [
+      "402:22394"
+    ]
+  },
+  {
+    "folder": "decision-2-store-focused-shopping",
+    "title": "Decision 2: Store-focused shopping",
+    "figmaNodes": [
+      "402:24299"
+    ]
+  },
+  {
+    "folder": "decision-3-short-checkout",
+    "title": "Decision 3: Short checkout",
+    "figmaNodes": [
+      "402:26311"
+    ]
+  },
+  {
+    "folder": "the-shift",
+    "title": "The Shift",
+    "figmaNodes": [
+      "402:28393"
+    ]
+  },
+  {
+    "folder": "final-experience",
+    "title": "Final Experience",
+    "figmaNodes": [
+      "404:34260"
+    ]
+  },
+  {
+    "folder": "reflection",
+    "title": "Reflection",
+    "figmaNodes": [
+      "404:36828"
+    ]
+  },
+  {
+    "folder": "next-works",
+    "title": "Next works",
+    "figmaNodes": [
+      "404:36280"
+    ],
+    "kind": "related-work"
+  }
+]

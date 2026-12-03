@@ -1,6 +1,5 @@
 // Two identical photo groups keep the end-to-start transition seamless.
-const lifeGallery = document.querySelector('[data-node-id="213:8659"]');
-if (lifeGallery) {
+for (const lifeGallery of document.querySelectorAll('[data-node-id="213:8659"]')) {
   lifeGallery.classList.add('life-gallery');
   lifeGallery.setAttribute('tabindex', '0');
   lifeGallery.setAttribute('aria-label', 'Life beyond the screen photos. Focus or hover to pause scrolling.');

@@ -1,35 +1,29 @@
 # Mohan Rao Portfolio
 
-## Preview and build
+Start with a screen-size folder:
 
-Run `npm run dev` or `node server.mjs`, then open http://localhost:5173. Refresh after editing a section to see the change.
+- [Desktop](desktop/)
+- [Tablet](tablet/)
+- [Mobile](mobile/)
 
-Run `npm run build` or `node build.mjs` to regenerate the pages and `dist/` before sharing or publishing. No package installation is required. Do not edit generated `index.html` pages directly.
+Each contains **hero**, **case-studies**, **journey-so-far**, **life-beyond-the-screen**, and **footer**. Inside case-studies are **manzilchaser**, **vasthra-shree**, **academic-app**, and **parkease**.
 
-## Folder guide
+ManzilChaser and Vasthra Shree contain their complete named case-study sections for every screen size. Academic App and ParkEase contain their homepage cards and published Medium destinations. Their articles open in new tabs.
 
-- `sections/hero/`: homepage hero and navigation.
-- `sections/selected-works/`: work section layout and project order.
-- `sections/selected-works/manzilchaser/`: homepage ManzilChaser cards.
-- `case-studies/manzilchaser/`: complete case study, with desktop/, tablet/ and mobile/ section folders.
-- `sections/selected-works/vasthra-shree/`: Vasthra Shree card.
-- `case-studies/vasthra-shree/`: Vasthra Shree case study with 12 named sections in desktop/, tablet/ and mobile/.
-- `sections/selected-works/academic-app/`: Academic App card.
-- `sections/selected-works/parkease/`: ParkEase card.
-- `sections/journey/`: experience timeline.
-- `sections/life-beyond-screen/`: looping photo gallery.
-- `sections/footer/`: contact footer.
+Original images, icons, video and shared scripts are included. Shared artwork stays in one location; every project's assets/README.md links directly to its real images. See [FOLDER-GUIDE.md](FOLDER-GUIDE.md) for the full map.
 
-Each project has separate `laptop/`, `tablet/`, and `mobile/` folders containing `card.html` and `card.css`, with shared artwork in `assets/`. See `sections/selected-works/DESIGN.md` for Figma references and verification steps. The complete case study lives in `case-studies/manzilchaser/`, organized into named desktop, tablet and mobile sections. Read its `EDITING.md` for the full editing workflow.
+## Preview and check
 
-`page.html` defines the homepage shell. `styles/shared.css` contains shared homepage styles. `render-page.mjs` combines homepage fragments; `build.mjs` generates the static output.
+Run `node server.mjs` and open http://127.0.0.1:5173. No package installation is required.
 
-The case study opens at `/case-studies/manzilchaser/`. The previous project-folder URL redirects there.
+Run `node build.mjs` and `node scripts/check-site.mjs` before publishing. The build generates index.html, both local case-study pages and dist/. Edit source fragments in the device folders, not generated pages.
 
-Fonts load from Fontshare and Google Fonts; Lenis loads from jsDelivr. Native scrolling remains available if Lenis cannot load. The photo loop pauses on hover or keyboard focus and respects reduced motion.
+## Shared features
 
-## Pending content
+- Local Lenis smooth scrolling on the homepage and both case studies, respecting reduced motion.
+- Infinite and manual Vasthra gallery scrolling with pause/play controls.
+- LinkedIn and Medium profiles open in new tabs.
+- Mail and Email Me open Gmail with an editable draft addressed to mohanrao.chinchula@gmail.com.
+- Resume and Instagram remain pending because their destinations have not been supplied.
 
-Email, resume and social URLs still need your content. Their unconfigured actions display a pending-link message. Academic App and ParkEase open their Medium case studies from all project cards. Vasthra Shree opens at `/case-studies/vasthra-shree/` from the homepage and ManzilChaser related-work cards.
-
-Read `HANDOFF.md` to continue in another chat or account.
+Read [EDITING.md](EDITING.md) for editing rules and [HANDOFF.md](HANDOFF.md) for continuation notes.

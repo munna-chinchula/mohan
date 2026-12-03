@@ -1,3 +1,3 @@
-# Edit academic-app cards
+# academic-app card editing
 
-Choose `laptop/`, `tablet/`, or `mobile/`. Each folder contains `card.html` for editable text/buttons and `card.css` for its styling. Shared artwork is in `assets/`. The ManzilChaser full case study remains in its separate `sections/` folders.
+Choose the matching screen-size folder under desktop/case-studies/academic-app/, tablet/case-studies/academic-app/ or mobile/case-studies/academic-app/. Edit card.html and card.css there. Keep original shared asset references intact.

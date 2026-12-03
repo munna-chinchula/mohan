@@ -1,3 +1,3 @@
-# life-beyond-screen
+# Shared life-beyond-the-screen
 
-Edit shared copy in index.html and shared appearance in styles.css. Device overrides are clearly separated in laptop/styles.css, tablet/styles.css, and mobile/styles.css. Assets remain shared.
+This folder contains shared styling, scripts and original media. Screen-size content and styles are in /desktop/life-beyond-the-screen/, /tablet/life-beyond-the-screen/ and /mobile/life-beyond-the-screen/. See /EDITING.md.

@@ -1,0 +1,86 @@
+[
+  {
+    "folder": "hero",
+    "title": "Hero",
+    "figmaNodes": [
+      "372:11466"
+    ]
+  },
+  {
+    "folder": "the-problem",
+    "title": "The problem",
+    "figmaNodes": [
+      "372:11414"
+    ]
+  },
+  {
+    "folder": "what-i-found",
+    "title": "What I found",
+    "figmaNodes": [
+      "372:11425"
+    ]
+  },
+  {
+    "folder": "how-i-decided",
+    "title": "How I decided",
+    "figmaNodes": [
+      "372:11440"
+    ]
+  },
+  {
+    "folder": "the-nine-decisions",
+    "title": "The nine decisions",
+    "figmaNodes": [
+      "372:11454"
+    ]
+  },
+  {
+    "folder": "part-1",
+    "title": "Part 1",
+    "figmaNodes": [
+      "365:13456"
+    ]
+  },
+  {
+    "folder": "part-2",
+    "title": "Part 2",
+    "figmaNodes": [
+      "370:8968",
+      "362:13381",
+      "365:13641"
+    ]
+  },
+  {
+    "folder": "part-3",
+    "title": "Part 3",
+    "figmaNodes": [
+      "365:13707",
+      "365:13791",
+      "365:13860"
+    ]
+  },
+  {
+    "folder": "part-4",
+    "title": "Part 4",
+    "figmaNodes": [
+      "371:9203",
+      "365:13981"
+    ]
+  },
+  {
+    "folder": "results",
+    "title": "Results",
+    "figmaNodes": [
+      "372:11898"
+    ]
+  },
+  {
+    "folder": "next-works",
+    "title": "Next works",
+    "figmaNodes": [
+      "379:14007"
+    ],
+    "kind": "related-work",
+    "mobileFigmaNode": "379:16412"
+  }
+]

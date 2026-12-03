@@ -1,3 +1,3 @@
-# Edit manzilchaser cards
+# manzilchaser card editing
 
-Choose `laptop/`, `tablet/`, or `mobile/`. Each folder contains `card.html` for editable text/buttons and `card.css` for its styling. Shared artwork is in `assets/`. The ManzilChaser full case study remains in its separate `sections/` folders.
+Choose the matching screen-size folder under desktop/case-studies/manzilchaser/, tablet/case-studies/manzilchaser/ or mobile/case-studies/manzilchaser/. Edit card.html and card.css there. Keep original shared asset references intact.

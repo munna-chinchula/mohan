@@ -1,3 +1,3 @@
-# Edit vasthra-shree cards
+# vasthra-shree card editing
 
-Choose `laptop/`, `tablet/`, or `mobile/`. Each folder contains `card.html` for editable text/buttons and `card.css` for its styling. Shared artwork is in `assets/`. The ManzilChaser full case study remains in its separate `sections/` folders.
+Choose the matching screen-size folder under desktop/case-studies/vasthra-shree/, tablet/case-studies/vasthra-shree/ or mobile/case-studies/vasthra-shree/. Edit card.html and card.css there. Keep original shared asset references intact.

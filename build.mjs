@@ -14,6 +14,6 @@ if(fs.existsSync(buildOutput))fs.rmSync(buildOutput,{recursive:true,force:true})
 fs.mkdirSync(buildOutput,{recursive:true});
 fs.writeFileSync('dist/index.html',html);
 fs.copyFileSync('script.js','dist/script.js');
-for(const folder of ['sections','styles','case-studies'])fs.cpSync(folder,'dist/'+folder,{recursive:true});
+for(const folder of ['desktop','tablet','mobile','sections','styles','case-studies'])fs.cpSync(folder,'dist/'+folder,{recursive:true});
 if(fs.existsSync('assets/shared'))fs.cpSync('assets/shared','dist/assets/shared',{recursive:true});
-console.log('Built portfolio from five section folders into dist/');
+console.log('Built the complete portfolio from desktop/, tablet/ and mobile/ into dist/');

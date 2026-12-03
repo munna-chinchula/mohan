@@ -2,13 +2,7 @@ const resizeDesign = () => document.documentElement.style.setProperty('--design-
 resizeDesign();
 window.addEventListener('resize', resizeDesign);
 import './sections/life-beyond-screen/script.js';
-// Enable smooth scrolling while honoring the visitor's motion preference.
-if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
-  import('https://cdn.jsdelivr.net/npm/lenis@1.3.17/+esm').then(({default: Lenis}) => {
-    const lenis = new Lenis({autoRaf:true, anchors:true});
-    window.portfolioScroll = lenis;
-  }).catch(() => {});
-}
+import './assets/shared/smooth-scroll.js';
 const notice = document.querySelector('#notice');
 function showNotice(message) {
   document.querySelector('#notice-text').textContent = message;

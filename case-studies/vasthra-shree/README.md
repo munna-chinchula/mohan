@@ -1,7 +1,11 @@
-# Vasthra Shree case study
+# Shared vasthra-shree page
 
-Open /case-studies/vasthra-shree/index.html. Clicking Vasthra Shree on the portfolio or ManzilChaser opens this page.
+This folder holds the published page shell, renderer, shared styling/behavior and original assets.
 
-The desktop, tablet, and mobile folders each contain clearly named sections in sections.json order. The supplied desktop composition scales proportionally for smaller screens; Next works uses the shared responsive carousel. The header and contact footer reuse the portfolio behavior.
+Full section sources moved to:
 
-Run node build.mjs and node scripts/check-site.mjs after editing.
+- [Desktop](../../desktop/case-studies/vasthra-shree/)
+- [Tablet](../../tablet/case-studies/vasthra-shree/)
+- [Mobile](../../mobile/case-studies/vasthra-shree/)
+
+The route remains /case-studies/vasthra-shree/index.html. This index.html is generated; edit the named sections in a screen-size folder. See /EDITING.md.

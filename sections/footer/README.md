@@ -1,3 +1,3 @@
-# footer
+# Shared footer
 
-Edit shared copy in index.html and shared appearance in styles.css. Device overrides are clearly separated in laptop/styles.css, tablet/styles.css, and mobile/styles.css. Assets remain shared.
+This folder contains shared styling, scripts and original media. Screen-size content and styles are in /desktop/footer/, /tablet/footer/ and /mobile/footer/. See /EDITING.md.

@@ -5,9 +5,9 @@
 .contact-wave{font-family:'Apple Color Emoji','Noto Color Emoji','Segoe UI Emoji',sans-serif;font-weight:400}
 .contact-intro p{margin:0;color:#50576b;font-family:'Figtree',sans-serif;font-weight:500;font-size:calc(19px * var(--footer-scale));line-height:calc(23px * var(--footer-scale));letter-spacing:0;text-align:center}
 .contact-links{display:flex;align-items:flex-start;justify-content:center;gap:calc(20px * var(--footer-scale))}
-.contact-links button{display:inline-flex;align-items:center;gap:calc(6px * var(--footer-scale));padding:0;border:0;background:transparent;color:#50576b;font-family:'Schoolbell',cursive;font-weight:400;font-size:calc(23px * var(--footer-scale));line-height:calc(28px * var(--footer-scale));letter-spacing:0;white-space:nowrap}
+.contact-links :is(button,a){display:inline-flex;align-items:center;gap:calc(6px * var(--footer-scale));padding:0;border:0;background:transparent;color:#50576b;font-family:'Schoolbell',cursive;font-weight:400;font-size:calc(23px * var(--footer-scale));line-height:calc(28px * var(--footer-scale));letter-spacing:0;white-space:nowrap}
 .contact-links img{display:block;flex-shrink:0;width:calc(28px * var(--footer-scale));height:calc(28px * var(--footer-scale));object-fit:cover}
 .contact-links .medium-icon{width:calc(24px * var(--footer-scale));height:calc(24px * var(--footer-scale))}
-.contact-links button:hover{opacity:.75}
+.contact-links :is(button,a):hover{opacity:.75}
 .contact-ocean{position:absolute;left:0;top:calc(257px * var(--footer-scale));width:100%;height:calc(273px * var(--footer-scale));overflow:hidden;pointer-events:none;z-index:0}
 .contact-ocean img{position:absolute;left:0;top:-75.82%;width:100%;height:175.82%;max-width:none}
