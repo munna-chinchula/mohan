@@ -18,7 +18,7 @@ for(const mode of ['laptop','tablet','mobile'])for(const project of projects){
  const html=fs.readFileSync(base+'/card.html','utf8');
  if(!fs.statSync(base+'/card.css').size)throw Error('Missing card styles: '+base);
  if(project==='academic-app'&&!html.includes('>_ACADEMIC APP_</p>'))throw Error('Incorrect Academic App label: '+mode);
- if(!html.includes(['manzilchaser','vasthra-shree'].includes(project)?'href=':'data-missing='))throw Error('Missing card action: '+base);
+ if(!html.includes('href='))throw Error('Missing card action: '+base);
  if(/style=\{\{/.test(html))throw Error('Unconverted style: '+base);
 }
 const studyBase='case-studies/manzilchaser/';
@@ -51,6 +51,14 @@ for(const mode of ['desktop','tablet','mobile']){
  const order=[...next.matchAll(/aria-label="([^"\n]+), (?:E-commerce|Education App|Parking App|Education Platform)"/g)].map(m=>m[1]);
  if(order.join(',')!=='Academic App,ParkEase App,ManzilChaser,Vasthra Shree')throw Error('Wrong Vasthra next-work order: '+mode);
  if(!next.includes('../manzilchaser/index.html'))throw Error('Missing return link to ManzilChaser');
+ const gallery=fs.readFileSync(vasthraBase+mode+'/the-final-experience/index.html','utf8');
+ if((gallery.match(/class="experience-phone"/g)||[]).length!==7)throw Error('Expected seven app screens: '+mode);
+ if(!gallery.includes('tabindex="0"')||!gallery.includes('experience-motion-toggle'))throw Error('Missing manual gallery controls: '+mode);
+}
+const externalStudies=['https://medium.com/@mohanrao.chinchula/designing-a-college-fee-management-app-that-evolved-into-a-unified-academic-platform-fa470c20b390','https://medium.com/@mohanrao.chinchula/finding-parking-shouldnt-feel-like-a-treasure-hunt-a240b3e41cc2'];
+for(const file of ['index.html',studyBase+'index.html',vasthraBase+'index.html']){
+ const html=fs.readFileSync(file,'utf8');
+ for(const url of externalStudies)if(html.split('href="'+url+'"').length-1!==3)throw Error('Missing responsive Medium links: '+file);
 }
 if(!home.includes('href="case-studies/vasthra-shree/index.html"'))throw Error('Missing Vasthra homepage link');
 if(/className=|src=\{|style=\{\{|figma.com\/api\/mcp\/asset/.test(vasthra))throw Error('Unconverted Vasthra source');

@@ -30,6 +30,6 @@ Fonts load from Fontshare and Google Fonts; Lenis loads from jsDelivr. Native sc
 
 ## Pending content
 
-Email, resume, social URLs, and the Academic App and ParkEase case studies still need your content. Their unconfigured actions display a pending-link message. Vasthra Shree opens at `/case-studies/vasthra-shree/` from the homepage and ManzilChaser related-work cards.
+Email, resume and social URLs still need your content. Their unconfigured actions display a pending-link message. Academic App and ParkEase open their Medium case studies from all project cards. Vasthra Shree opens at `/case-studies/vasthra-shree/` from the homepage and ManzilChaser related-work cards.
 
 Read `HANDOFF.md` to continue in another chat or account.
