@@ -1,4 +1,18 @@
 /* Skip paint/layout work below the viewport without changing document geometry. */
+/* The browser keeps a snapshot of the outgoing page until the next page can paint. */
+@view-transition{navigation:auto}
+::view-transition-old(root){animation:portfolio-page-out .16s ease-in both}
+::view-transition-new(root){animation:portfolio-page-in .25s ease-out both}
+@keyframes portfolio-page-out{to{opacity:0}}
+@keyframes portfolio-page-in{from{opacity:0}to{opacity:1}}
+.page-loading-cover{position:fixed;inset:0;z-index:2147483647;display:grid;place-items:center;background:#fff;color:#343942;font:500 1rem system-ui,sans-serif;transition:opacity .2s ease-out}
+.page-loading-cover.is-ready{opacity:0;pointer-events:none}
+@media(prefers-reduced-motion:reduce){
+ .page-loading-cover{transition:none}
+ @view-transition{navigation:none}
+ ::view-transition-old(root),::view-transition-new(root){animation:none}
+}
+
 .vasthra-section,.revised-chapter{content-visibility:auto;contain-intrinsic-size:auto 750px}
 .section-hero,.revised-chapter:first-child{content-visibility:visible}
 .journey-section,.life-section,.contact-footer{content-visibility:auto;contain-intrinsic-size:auto 520px}

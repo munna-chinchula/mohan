@@ -6,6 +6,7 @@ const manifestFile='assets/shared/optimized/manifest.json';
 const images=fs.existsSync(manifestFile)?JSON.parse(fs.readFileSync(manifestFile,'utf8')):{};
 const relative=(page,file)=>path.relative(path.dirname(page),file).replaceAll('\\','/');
 export function prepareDelivery(html,page){
+ html=html.replace('</body>',`<script src="${relative(page,'assets/shared/page-readiness.js')}"></script></body>`);
  const site='https://mohanchinchula.vercel.app';
  const url=site+'/'+(page==='index.html'?'':page);
  const title=html.match(/<title>([^<]+)<\/title>/)?.[1]||'Mohan Rao — Product Designer';
