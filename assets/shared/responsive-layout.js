@@ -9,6 +9,12 @@
  function mount(){
   const width=document.documentElement.clientWidth;
   for(const [name,state]of groups){
+   if(name==='study'){
+    const style=document.documentElement.style;
+    style.setProperty('--revised-scale',width/1440);
+    style.setProperty('--mobile-study-scale',width/390);
+    style.setProperty('--design-scale',width/1440);
+   }
    const mode=width<=(name==='works'?600:700)?'mobile':width<=1100?'tablet':'desktop';
    if(state.mode===mode)continue;
    const template=state.templates.get(mode),fragment=template.content.cloneNode(true);

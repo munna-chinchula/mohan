@@ -6,6 +6,19 @@ const manifestFile='assets/shared/optimized/manifest.json';
 const images=fs.existsSync(manifestFile)?JSON.parse(fs.readFileSync(manifestFile,'utf8')):{};
 const relative=(page,file)=>path.relative(path.dirname(page),file).replaceAll('\\','/');
 export function prepareDelivery(html,page){
+ if(page.startsWith('case-studies/')){
+  html=html.replace(/<body>/,`<body><script>
+   const studyCover=document.createElement('div');
+   studyCover.classList.add('page-loading-cover');
+   studyCover.setAttribute('role','status');
+   studyCover.innerHTML='<span>Opening case study…</span>';
+   document.body.append(studyCover);
+   setTimeout(()=>studyCover.remove(),3000);
+  </script>`);
+  // Mount the study before parsing the footer, without a separate script request.
+  const bootstrap=fs.readFileSync('assets/shared/responsive-layout.js','utf8').replace(/^\/\/[^\r\n]*\r?\n/,'');
+  html=html.replace('<script src="../../assets/shared/responsive-layout.js"></script>',`<script data-source="responsive-layout.js">${bootstrap}</script>`);
+ }
  html=html.replace('</body>',`<script src="${relative(page,'assets/shared/page-readiness.js')}"></script></body>`);
  const site='https://mohanchinchula.vercel.app';
  const url=site+'/'+(page==='index.html'?'':page);
@@ -62,7 +75,11 @@ export function prepareDelivery(html,page){
  html=html.replace(/\sdata-name="[^"]*"/g,'').replace(/\sdata-node-id="([^"]*)"/g,(match,id)=>keepIds.has(id)?match:'');
  const css=[],seen=new Set();let first=true;
  html=html.replace(/<link\s+rel="stylesheet"\s+href="([^"]+)"\s*\/?>/g,(tag,href)=>{
-  if(/^https?:/.test(href))return tag;
+  if(/^https?:/.test(href)){
+   return page.startsWith('case-studies/')
+    ? tag.replace('rel="stylesheet"',`rel="stylesheet" media="print" onload="this.media='all'"`)+`<noscript>${tag}</noscript>`
+    : tag;
+  }
   const file=path.resolve(path.dirname(page),href);let text=fs.readFileSync(file,'utf8');
   text=text.replace(/@import\s+url\(['"]?([^)'"\s]+)['"]?\);?/g,(_,ref)=>fs.readFileSync(path.resolve(path.dirname(file),ref),'utf8'));
   if(!seen.has(text)){seen.add(text);css.push(text);}

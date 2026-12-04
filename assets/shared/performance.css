@@ -1,21 +1,16 @@
-/* Skip paint/layout work below the viewport without changing document geometry. */
-/* The browser keeps a snapshot of the outgoing page until the next page can paint. */
-@view-transition{navigation:auto}
-::view-transition-old(root){animation:portfolio-page-out .16s ease-in both}
-::view-transition-new(root){animation:portfolio-page-in .25s ease-out both}
-@keyframes portfolio-page-out{to{opacity:0}}
-@keyframes portfolio-page-in{from{opacity:0}to{opacity:1}}
-.page-loading-cover{position:fixed;inset:0;z-index:2147483647;display:grid;place-items:center;background:#fff;color:#343942;font:500 1rem system-ui,sans-serif;transition:opacity .2s ease-out}
+/* Keep study sections paintable during fast scrolling. Only defer homepage sections. */
+.page-loading-cover{position:fixed;inset:0;z-index:2147483647;display:grid;place-items:center;background:#fff;color:#343942;font:500 1rem system-ui,sans-serif;transition:opacity .35s ease-out}
+.page-loading-cover span{display:grid;justify-items:center;gap:14px;animation:show-loading-label .15s .15s both}
+.page-loading-cover span::before{content:"";width:22px;height:22px;border:2px solid #dedfe2;border-top-color:#343942;border-radius:50%;animation:spin-loading-indicator .7s linear infinite}
+@keyframes show-loading-label{from{opacity:0}to{opacity:1}}
+@keyframes spin-loading-indicator{to{transform:rotate(360deg)}}
 .page-loading-cover.is-ready{opacity:0;pointer-events:none}
 @media(prefers-reduced-motion:reduce){
  .page-loading-cover{transition:none}
- @view-transition{navigation:none}
- ::view-transition-old(root),::view-transition-new(root){animation:none}
+ .page-loading-cover span,.page-loading-cover span::before{animation:none}
 }
 
-.vasthra-section,.revised-chapter{content-visibility:auto;contain-intrinsic-size:auto 750px}
-.section-hero,.revised-chapter:first-child{content-visibility:visible}
-.journey-section,.life-section,.contact-footer{content-visibility:auto;contain-intrinsic-size:auto 520px}
+main > :is(.journey-section,.life-section,.contact-footer){content-visibility:auto;contain-intrinsic-size:auto 520px}
 @media(prefers-reduced-motion:reduce){.life-track{animation:none!important}}
 
 /* Placeholders are painted inside existing image boxes, never over page content. */
