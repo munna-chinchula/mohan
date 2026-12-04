@@ -1,5 +1,5 @@
 /* Keep study sections paintable during fast scrolling. Only defer homepage sections. */
-.page-loading-cover{position:fixed;inset:0;z-index:2147483647;display:grid;place-items:center;background:#fff;color:#343942;font:500 1rem system-ui,sans-serif;transition:opacity .35s ease-out}
+.page-loading-cover{position:fixed;inset:0;z-index:2147483647;display:grid;place-items:center;background:#fff;color:#343942;font:500 1rem system-ui,sans-serif;transition:opacity .2s ease-out}
 .page-loading-cover span{display:grid;justify-items:center;gap:14px;animation:show-loading-label .15s .15s both}
 .page-loading-cover span::before{content:"";width:22px;height:22px;border:2px solid #dedfe2;border-top-color:#343942;border-radius:50%;animation:spin-loading-indicator .7s linear infinite}
 @keyframes show-loading-label{from{opacity:0}to{opacity:1}}

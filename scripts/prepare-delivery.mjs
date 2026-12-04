@@ -7,6 +7,10 @@ const images=fs.existsSync(manifestFile)?JSON.parse(fs.readFileSync(manifestFile
 const relative=(page,file)=>path.relative(path.dirname(page),file).replaceAll('\\','/');
 export function prepareDelivery(html,page){
  if(page.startsWith('case-studies/')){
+  // Keep the browser's initial canvas neutral, even before the CSS bundle arrives.
+  html=html.replace('<head>',`<head>
+   <style>html{background:#fff}html.study-opening body{background:transparent}</style>
+   <script>document.documentElement.classList.add('study-opening');setTimeout(()=>document.documentElement.classList.remove('study-opening'),3000);</script>`);
   html=html.replace(/<body>/,`<body><script>
    const studyCover=document.createElement('div');
    studyCover.classList.add('page-loading-cover');
