@@ -9,7 +9,7 @@ function watchImages(){
   if(watched.has(img)||! /\.(webp|png|jpe?g)(?:\?|$)/i.test(img.getAttribute('src')||''))continue;
   watched.add(img);
   // Leave small icons and transparent vector artwork untouched.
-  if(img.complete||parseFloat(getComputedStyle(img).width)<100)continue;
+  if(img.complete||img.loading==='eager'||parseFloat(getComputedStyle(img).width)<100)continue;
   img.classList.add('image-loading');observer.observe(img);
   const finish=()=>{
    observer.unobserve(img);

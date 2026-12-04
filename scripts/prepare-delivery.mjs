@@ -41,7 +41,10 @@ export function prepareDelivery(html,page){
    const file=path.relative(root,path.resolve(path.dirname(page),src)).replaceAll('\\','/');
    return `${attribute}="${images[file]?relative(page,images[file].file):src}"`;
   });
-  if(tag.startsWith('<img'))tag=tag.replace(/\s(?:loading|decoding|fetchpriority)="[^"]*"/g,'').replace(/\s*\/?>$/,` loading="${critical?'eager':'lazy'}" decoding="async">`);
+  if(tag.startsWith('<img')){
+   const priority=tag.includes('fetchpriority="high"');
+   tag=tag.replace(/\s(?:loading|decoding)="[^"]*"/g,'').replace(/\s*\/?>$/,` loading="${critical||priority?'eager':'lazy'}" decoding="async">`);
+  }
   if(tag.startsWith('<video'))tag=tag.replace('preload="auto"','preload="none"');
   if(tag.startsWith('<source')&&tag.includes('video/'))tag=tag.replace(' src=',' data-src=');
   return tag;
