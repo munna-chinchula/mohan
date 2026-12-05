@@ -16,9 +16,13 @@
     style.setProperty('--mobile-study-scale',width/390);
    }
    const mode=width<=(name==='works'?600:700)?'mobile':width<=1100?'tablet':'desktop';
-   if(state.mode===mode)continue;
+   if(state.mode===mode){
+    if(name==='works')state.node.style.setProperty('--works-scale',width/({mobile:390,tablet:1024,desktop:1440}[mode]));
+    continue;
+   }
    const template=state.templates.get(mode),fragment=template.content.cloneNode(true);
    const node=fragment.firstElementChild;
+   if(name==='works')node.style.setProperty('--works-scale',width/({mobile:390,tablet:1024,desktop:1440}[mode]));
    if(state.node)state.node.replaceWith(fragment);else template.before(fragment);
    state.node=node;state.mode=mode;
    document.dispatchEvent(new CustomEvent('portfolio:layout-ready',{detail:{group:name,mode}}));

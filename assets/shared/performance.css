@@ -57,7 +57,9 @@
  .hero .button:active,.section-works a:active{scale:none}
  .contact-links :is(a,button):hover img{rotate:none}
 }
-.navigation .brand,.navigation nav a,.study-nav .study-brand,.study-nav nav a:nth-child(n),.hero .description{font-family:Figtree,Arial,sans-serif}
-@media(hover:hover){
- .section-works .portfolio-project-card:hover,.next-work-card:hover{outline:2px solid #667995;outline-offset:-2px}
+.navigation .brand,.navigation nav a,body>.study-nav .study-brand,body>.study-nav nav a:nth-child(n){
+ font-family:Figtree,Arial,sans-serif;
+ letter-spacing:normal;
 }
+.hero .description{font-family:Figtree,Arial,sans-serif}
+.next-works .next-works-track{justify-content:safe center}

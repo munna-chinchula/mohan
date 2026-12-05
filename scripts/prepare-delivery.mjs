@@ -24,6 +24,7 @@ export function prepareDelivery(html,page){
   const readiness=fs.readFileSync('assets/shared/page-readiness.js','utf8');
   html=html.replace('<script src="../../assets/shared/responsive-layout.js"></script>',`<script data-source="responsive-layout.js">${bootstrap}</script><script>${readiness}</script>`);
  }else{
+  html=html.replace('<head>',`<head><script>document.documentElement.style.setProperty('--design-scale',document.documentElement.clientWidth/1440);</script>`);
   html=html.replace('<script src="assets/shared/responsive-layout.js"></script>',`<script data-source="responsive-layout.js">${bootstrap}</script>`);
  }
  const site='https://mohanchinchula.vercel.app';
@@ -82,9 +83,7 @@ export function prepareDelivery(html,page){
  const css=[],seen=new Set();let first=true;
  html=html.replace(/<link\s+rel="stylesheet"\s+href="([^"]+)"\s*\/?>/g,(tag,href)=>{
   if(/^https?:/.test(href)){
-   return page.startsWith('case-studies/')
-    ? tag.replace('rel="stylesheet"',`rel="stylesheet" media="print" onload="this.media='all'"`)+`<noscript>${tag}</noscript>`
-    : tag;
+   return tag.replace('rel="stylesheet"',`rel="stylesheet" media="print" onload="this.media='all'"`)+`<noscript>${tag}</noscript>`;
   }
   const file=path.resolve(path.dirname(page),href);let text=fs.readFileSync(file,'utf8');
   text=text.replace(/@import\s+url\(['"]?([^)'"\s]+)['"]?\);?/g,(_,ref)=>fs.readFileSync(path.resolve(path.dirname(file),ref),'utf8'));
