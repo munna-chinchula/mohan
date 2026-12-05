@@ -6,6 +6,7 @@ const manifestFile='assets/shared/optimized/manifest.json';
 const images=fs.existsSync(manifestFile)?JSON.parse(fs.readFileSync(manifestFile,'utf8')):{};
 const relative=(page,file)=>path.relative(path.dirname(page),file).replaceAll('\\','/');
 export function prepareDelivery(html,page){
+ const bootstrap=fs.readFileSync('assets/shared/responsive-layout.js','utf8').replace(/^\/\/[^\r\n]*\r?\n/,'');
  if(page.startsWith('case-studies/')){
   // Keep the browser's initial canvas neutral, even before the CSS bundle arrives.
   html=html.replace('<head>',`<head>
@@ -20,17 +21,18 @@ export function prepareDelivery(html,page){
    setTimeout(()=>studyCover.remove(),3000);
   </script>`);
   // Mount the study before parsing the footer, without a separate script request.
-  const bootstrap=fs.readFileSync('assets/shared/responsive-layout.js','utf8').replace(/^\/\/[^\r\n]*\r?\n/,'');
-  html=html.replace('<script src="../../assets/shared/responsive-layout.js"></script>',`<script data-source="responsive-layout.js">${bootstrap}</script>`);
+  const readiness=fs.readFileSync('assets/shared/page-readiness.js','utf8');
+  html=html.replace('<script src="../../assets/shared/responsive-layout.js"></script>',`<script data-source="responsive-layout.js">${bootstrap}</script><script>${readiness}</script>`);
+ }else{
+  html=html.replace('<script src="assets/shared/responsive-layout.js"></script>',`<script data-source="responsive-layout.js">${bootstrap}</script>`);
  }
- html=html.replace('</body>',`<script src="${relative(page,'assets/shared/page-readiness.js')}"></script></body>`);
  const site='https://mohanchinchula.vercel.app';
  const url=site+'/'+(page==='index.html'?'':page);
  const title=html.match(/<title>([^<]+)<\/title>/)?.[1]||'Mohan Rao — Product Designer';
  const description=html.match(/<meta name="description" content="([^"]+)"/)?.[1]||'Chinchula Mohan Rao — Product Designer';
  const metadata=`
  <link rel="canonical" href="${url}">
- <link rel="icon" type="image/png" href="${relative(page,'assets/shared/social/portrait-icon-v2.png')}">
+ <link rel="icon" type="image/x-icon" sizes="16x16 32x32 48x48" href="${relative(page,'favicon.ico')}">
  <link rel="apple-touch-icon" href="${relative(page,'assets/shared/social/portrait-icon-v2.png')}">
  <meta property="og:type" content="website">
  <meta property="og:site_name" content="Mohan Rao Portfolio">

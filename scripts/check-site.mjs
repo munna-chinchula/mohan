@@ -32,9 +32,9 @@ for(const mode of ['desktop','tablet','mobile']){
  const narrative=sections.filter(s=>s.kind!=='related-work').map(s=>fs.readFileSync(source+s.folder+'/index.html','utf8')).join('');
  if((narrative.match(/<ol\b/g)||[]).length!==9)throw Error('Expected nine decisions in '+mode);
  const next=fs.readFileSync(source+'next-works/index.html','utf8');
- if((next.match(/class="next-work-card /g)||[]).length!==4)throw Error('Expected four next-work cards in '+mode);
+ if((next.match(/class="next-work-card /g)||[]).length!==3)throw Error('Expected three next-work cards in '+mode);
  const actual=[...next.matchAll(/aria-label="([^"\n]+), (?:E-commerce|Education App|Parking App|Education Platform)"/g)].map(m=>m[1]);
- if(actual.join(',')!=='Vasthra Shree,Academic App,ParkEase App,ManzilChaser')throw Error('Wrong project order in '+mode);
+ if(actual.join(',')!=='Vasthra Shree,Academic App,ParkEase App')throw Error('Wrong project order in '+mode);
 }
 if(study.includes('id="discovery"')||study.includes('id="the-parents-perspective"'))throw Error('Removed chapters remain');
 if(!study.includes('data-node-id="376:13398"'))throw Error('Missing approved mobile layout');
@@ -53,7 +53,7 @@ for(const mode of ['desktop','tablet','mobile']){
  for(const section of vasthraSections)for(const file of ['index.html','styles.css','README.md'])if(!fs.existsSync(source+section.folder+'/'+file))throw Error('Missing Vasthra section: '+mode+'/'+section.folder+'/'+file);
  const next=fs.readFileSync(source+'next-works/index.html','utf8');
  const order=[...next.matchAll(/aria-label="([^"\n]+), (?:E-commerce|Education App|Parking App|Education Platform)"/g)].map(m=>m[1]);
- if(order.join(',')!=='Academic App,ParkEase App,ManzilChaser,Vasthra Shree')throw Error('Wrong Vasthra next-work order: '+mode);
+ if(order.join(',')!=='Academic App,ParkEase App,ManzilChaser')throw Error('Wrong Vasthra next-work order: '+mode);
  if(!next.includes('../manzilchaser/index.html'))throw Error('Missing return link to ManzilChaser');
  const gallery=fs.readFileSync(source+'the-final-experience/index.html','utf8');
  if((gallery.match(/class="experience-phone"/g)||[]).length!==7)throw Error('Expected seven app screens: '+mode);
