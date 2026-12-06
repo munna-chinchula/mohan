@@ -26,6 +26,7 @@
 @media(prefers-reduced-motion:reduce){
  .image-loading.is-loading-visible,.image-arrived{animation:none}
  .next-work-card,.hero a,.contact-footer a,.study-nav a{transition:none;translate:none}
+ .next-work-card:is(:hover,:active){translate:none}
 }
 
 /* Small interaction cues; no scroll listeners or continuous decorative loops. */
@@ -62,4 +63,10 @@
  letter-spacing:normal;
 }
 .hero .description{font-family:Figtree,Arial,sans-serif}
-.next-works .next-works-track{justify-content:safe center}
+.next-works .next-works-track{
+ justify-content:safe center;
+ /* Leave room inside the scroll area for the hover lift and shadow. */
+ padding-block:8px 22px;
+ padding-inline:16px;
+ scroll-padding-inline:16px;
+}
