@@ -63,6 +63,17 @@
  letter-spacing:normal;
 }
 .hero .description{font-family:Figtree,Arial,sans-serif}
+.project-status-badge{
+ align-self:flex-start;
+ display:inline-block;
+ margin-bottom:6px;
+ padding:3px 8px;
+ border-radius:999px;
+ background:#e5efff;
+ color:#174980;
+ font:600 11px/1.3 Figtree,Arial,sans-serif;
+ letter-spacing:normal;
+}
 .next-works .next-works-track{
  justify-content:safe center;
  /* Leave room inside the scroll area for the hover lift and shadow. */
