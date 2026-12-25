@@ -7,7 +7,7 @@ root=Path(__file__).resolve().parent.parent
 output=root/'assets/shared/optimized'
 output.mkdir(parents=True,exist_ok=True)
 mapping={}; originals=0; optimized=0; seen={}
-for folder in ('sections','case-studies'):
+for folder in ('home','projects'):
  for source in (root/folder).rglob('*'):
   if source.suffix.lower() not in ('.png','.jpg','.jpeg') or source.stat().st_size<12000:
    continue

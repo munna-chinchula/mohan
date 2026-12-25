@@ -1,7 +1,7 @@
 const resizeDesign = () => document.documentElement.style.setProperty('--design-scale', document.documentElement.clientWidth / 1440);
 resizeDesign();
 window.addEventListener('resize', resizeDesign);
-import './sections/life-beyond-screen/script.js';
+import './home/shared/life-beyond-screen/script.js';
 import './assets/shared/smooth-scroll.js';
 import './assets/shared/hero-media.js';
 import './assets/shared/micro-animations.js';
@@ -29,6 +29,6 @@ document.querySelectorAll('.figma-canvas div').forEach(el => {
   el.addEventListener('keydown',e => {if(e.key==='Enter'||e.key===' '){e.preventDefault();activate();}});
 });
 
-import './sections/hero/navigation.js';
+import './home/shared/hero/navigation.js';
 
-import './sections/selected-works/responsive.js';
+import './home/shared/selected-works/responsive.js';

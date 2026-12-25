@@ -14,20 +14,21 @@ for(const file of pages){
  }
 }
 for(const mode of ['desktop','tablet','mobile'])for(const project of projects){
- const base=`${mode}/case-studies/${project}`;
+ const base=`projects/${project}/card/${mode}`;
  const html=fs.readFileSync(base+'/card.html','utf8');
  if(!fs.statSync(base+'/card.css').size)throw Error('Missing card styles: '+base);
  if(project==='academic-app'&&!html.includes('>_ACADEMIC APP_</p>'))throw Error('Incorrect Academic App label: '+mode);
  if(!html.includes('href='))throw Error('Missing card action: '+base);
  if(/style=\{\{/.test(html))throw Error('Unconverted style: '+base);
 }
-const studyBase='case-studies/manzilchaser/';
+const studyBase='projects/manzilchaser/shared/';
+const studyPage='case-studies/manzilchaser/index.html';
 const sections=JSON.parse(fs.readFileSync(studyBase+'sections.json','utf8'));
 const expected=['hero','the-problem','what-i-found','how-i-decided','the-nine-decisions','part-1','part-2','part-3','part-4','results','next-works'];
 if(JSON.stringify(sections.map(s=>s.folder))!==JSON.stringify(expected))throw Error('Incorrect named section order');
-const study=fs.readFileSync(studyBase+'index.html','utf8');
+const study=fs.readFileSync(studyPage,'utf8');
 for(const mode of ['desktop','tablet','mobile']){
- const source=mode+'/case-studies/manzilchaser/';
+ const source='projects/manzilchaser/'+mode+'/';
  for(const section of sections)for(const file of ['index.html','styles.css','README.md'])if(!fs.existsSync(source+section.folder+'/'+file))throw Error('Missing '+mode+' section file: '+section.folder+'/'+file);
  const narrative=sections.filter(s=>s.kind!=='related-work').map(s=>fs.readFileSync(source+s.folder+'/index.html','utf8')).join('');
  if((narrative.match(/<ol\b/g)||[]).length!==9)throw Error('Expected nine decisions in '+mode);
@@ -43,13 +44,14 @@ const home=fs.readFileSync('index.html','utf8');
 if(/co[ -]?founder/i.test(home))throw Error('Outdated founder title on homepage');
 if(!home.includes('<span>Product Designer</span> @MANZILCHASER'))throw Error('Missing corrected Product Designer role');
 if(!home.includes('href="case-studies/manzilchaser/index.html"'))throw Error('Landing page does not link to the case study');
-for(const mode of ['desktop','tablet','mobile'])for(const section of ['hero','case-studies','journey-so-far','life-beyond-the-screen','footer'])for(const file of ['index.html','styles.css','README.md'])if(!fs.existsSync(mode+'/'+section+'/'+file))throw Error('Missing '+mode+' homepage section: '+section+'/'+file);
-const vasthraBase='case-studies/vasthra-shree/';
+for(const mode of ['desktop','tablet','mobile'])for(const section of ['hero','projects','journey-so-far','life-beyond-the-screen','footer'])for(const file of ['index.html','styles.css','README.md'])if(!fs.existsSync('home/'+mode+'/'+section+'/'+file))throw Error('Missing '+mode+' homepage section: '+section+'/'+file);
+const vasthraBase='projects/vasthra-shree/shared/';
+const vasthraPage='case-studies/vasthra-shree/index.html';
 const vasthraSections=JSON.parse(fs.readFileSync(vasthraBase+'sections.json','utf8'));
-const vasthra=fs.readFileSync(vasthraBase+'index.html','utf8');
+const vasthra=fs.readFileSync(vasthraPage,'utf8');
 for(const copy of ['Ethnic wear,','The Opportunity','Research &amp; Insights','Design Exploration','Location-first home','Store-focused shopping','Short checkout','The Shift','Reflection','Thank you','id="contact"'])if(!vasthra.includes(copy))throw Error('Missing Vasthra content: '+copy);
 for(const mode of ['desktop','tablet','mobile']){
- const source=mode+'/case-studies/vasthra-shree/';
+ const source='projects/vasthra-shree/'+mode+'/';
  for(const section of vasthraSections)for(const file of ['index.html','styles.css','README.md'])if(!fs.existsSync(source+section.folder+'/'+file))throw Error('Missing Vasthra section: '+mode+'/'+section.folder+'/'+file);
  const next=fs.readFileSync(source+'next-works/index.html','utf8');
  const order=[...next.matchAll(/aria-label="([^"\n]+), (?:E-commerce|Education App|Parking App|Education Platform)"/g)].map(m=>m[1]);
@@ -60,7 +62,7 @@ for(const mode of ['desktop','tablet','mobile']){
  if(!gallery.includes('tabindex="0"')||!gallery.includes('experience-motion-toggle'))throw Error('Missing manual gallery controls: '+mode);
 }
 const externalStudies=['https://medium.com/@mohanrao.chinchula/designing-a-college-fee-management-app-that-evolved-into-a-unified-academic-platform-fa470c20b390','https://medium.com/@mohanrao.chinchula/finding-parking-shouldnt-feel-like-a-treasure-hunt-a240b3e41cc2'];
-for(const file of ['index.html',studyBase+'index.html',vasthraBase+'index.html']){
+for(const file of ['index.html',studyPage,vasthraPage]){
  const html=fs.readFileSync(file,'utf8');
  for(const url of externalStudies)if(html.split('href="'+url+'"').length-1!==3)throw Error('Missing responsive Medium links: '+file);
  for(const match of html.matchAll(/<a\b[^>]*href="https:\/\/medium\.com\/[^>]*>/g))if(!match[0].includes('target="_blank"')||!match[0].includes('rel="noopener noreferrer"'))throw Error('Medium case study must open in a new tab: '+file);
@@ -73,15 +75,15 @@ for(const file of ['index.html',studyBase+'index.html',vasthraBase+'index.html']
 for(const file of ['assets/shared/smooth-scroll.js','assets/shared/lenis/lenis.js','assets/shared/lenis/lenis.css','assets/shared/lenis/LICENSE'])if(!fs.existsSync(file)||!fs.statSync(file).size)throw Error('Missing local Lenis dependency: '+file);
 for(const mode of ['desktop','tablet','mobile']){
  for(const project of ['manzilchaser','vasthra-shree']){
-  const source=mode+'/case-studies/'+project+'/';
+  const source='projects/'+project+'/'+mode+'/';
   const manifest=JSON.parse(fs.readFileSync(source+'sections.json','utf8'));
-  const shared=JSON.parse(fs.readFileSync('case-studies/'+project+'/sections.json','utf8'));
+  const shared=JSON.parse(fs.readFileSync('projects/'+project+'/shared/sections.json','utf8'));
   if(manifest.map(s=>s.folder).join(',')!==shared.map(s=>s.folder).join(','))throw Error('Inconsistent section order: '+source);
  }
  for(const project of ['academic-app','parkease']){
-  const source=mode+'/case-studies/'+project+'/';
+  const source='projects/'+project+'/'+mode+'/';
   const destination=JSON.parse(fs.readFileSync(source+'case-study.json','utf8'));
-  if(destination.hosting!=='Medium'||destination.target!=='_blank'||!fs.readFileSync(source+'card.html','utf8').includes(destination.url))throw Error('Incorrect external case-study destination: '+source);
+  if(destination.hosting!=='Medium'||destination.target!=='_blank'||!fs.readFileSync('projects/'+project+'/card/'+mode+'/card.html','utf8').includes(destination.url))throw Error('Incorrect external case-study destination: '+source);
  }
 }
 // Follow production styles and scripts to catch broken imports after moving folders.

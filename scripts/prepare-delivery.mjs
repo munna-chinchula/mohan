@@ -78,7 +78,7 @@ export function prepareDelivery(html,page){
   if(entry.isDirectory())collectIds(file);
   else if(/\.(css|js)$/.test(file))for(const match of fs.readFileSync(file,'utf8').matchAll(/data-node-id=["'](\d+:\d+)["']/g))keepIds.add(match[1]);
  }}
- for(const dir of ['sections','desktop','tablet','mobile','case-studies'])collectIds(dir);
+ for(const dir of ['home','projects','sections','case-studies'])collectIds(dir);
  html=html.replace(/\sdata-name="[^"]*"/g,'').replace(/\sdata-node-id="([^"]*)"/g,(match,id)=>keepIds.has(id)?match:'');
  const css=[],seen=new Set();let first=true;
  html=html.replace(/<link\s+rel="stylesheet"\s+href="([^"]+)"\s*\/?>/g,(tag,href)=>{
