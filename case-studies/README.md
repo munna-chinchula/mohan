@@ -1,3 +1,3 @@
-# Case studies
+# Published case study pages
 
-ManzilChaser is the complete case study in manzilchaser/. Its desktop/, tablet/ and mobile/ folders contain the named sections and editing notes. The portfolio landing page remains at ../index.html.
+The build writes these pages to keep their web addresses unchanged. Don't edit them here: each case study's files are in [../projects/](../projects/).

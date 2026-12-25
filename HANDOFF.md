@@ -2,7 +2,7 @@
 
 Repository: https://github.com/munna-chinchula/mohan
 
-Use desktop/, tablet/ and mobile/ as the starting points for edits. FOLDER-GUIDE.md describes the full structure. The older section/device and case-study/device paths have been moved, not duplicated.
+Edit case studies in projects/<name>/ and homepage sections in home/. FOLDER-GUIDE.md describes the full structure.
 
 The homepage, ManzilChaser and Vasthra Shree are implemented. Academic App and ParkEase open the supplied Medium articles in new tabs. LinkedIn and Medium profile links are configured. Both email actions open Gmail compose with recipient mohanrao.chinchula@gmail.com and an editable draft. Resume and Instagram are pending.
 
